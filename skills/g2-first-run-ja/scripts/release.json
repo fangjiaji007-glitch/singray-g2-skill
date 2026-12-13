@@ -1,0 +1,8 @@
+{
+  "version": "0.4.0",
+  "apps": {
+    "fireworks": {"package": "com.singray.starter.fireworks", "apk": "G2StarterFireworks.apk"},
+    "imu": {"package": "com.singray.g2imucheck", "apk": "G2ImuCheck.apk"},
+    "rgb": {"package": "com.singray.g2rgbcheck", "apk": "G2RgbCheck.apk"}
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK.git",
+  "commit": "11cbcce4405872be2e48a6ee26ab88ba3765ba40",
+  "projectVersion": "4.2.0.2",
+  "editor": "2022.3.62f3",
+  "revision": "96770f904ca7",
+  "platform": "Windows x64",
+  "jdk": "11.0.14.1",
+  "ndk": "23.1.7779620",
+  "sdkPlatform": 35,
+  "buildTools": "34.0.0",
+  "platformTools": "32.0.0",
+  "minSdk": 30,
+  "abi": "arm64-v8a",
+  "backend": "IL2CPP",
+  "modules": [
+    "android"
+  ],
+  "includeChildModules": true,
+  "scenes": {
+    "viewer": "Assets/XRFoundation/SampleScenes/Viewer/Scenes/Viewer.unity",
+    "hub": "Assets/XRFoundation/SampleScenes/SDKSampleHub/Scenes/SDKSamples.unity"
+  },
+  "files": {
+    "Packages/manifest.json": "78cdb53977ac09ee058d48d42610b1240b08472bd270a21067985d6d80886e72",
+    "Packages/packages-lock.json": "3851dff4737b78abc1405f793af1ebbfab2ea2fe1057b6e2af058fb64f79606e",
+    "ProjectSettings/ProjectVersion.txt": "b51164d22c4d2716ba8aee7f0b59d6b7dd0efa8552fd1db2a8c3b123fae3a1ec",
+    "ProjectSettings/ProjectSettings.asset": "cf87fdd92b7f28364363b597c7e026e91c1975d23011d5a9cbb2e82a01e6c79b",
+    "ProjectSettings/EditorBuildSettings.asset": "8563ac079c7a77279b625f6ec170d44339f9fc28f66826389b80a22f83a133d9"
+  },
+  "lfs": {
+    "Assets/XRFoundation/Core/Foundation/MediaRecorder/NatCorder/Plugins/Android/NatCorder.aar": {
+      "sha256": "37ba9361d9533de12653eadb635c78aa6579f094dbfdfd7f5e7b77f079014873",
+      "bytes": 58616
+    },
+    "Assets/XRFoundation/Core/Foundation/MediaRecorder/NatCorder/Plugins/Android/NatRender.aar": {
+      "sha256": "20d7f91fa868a16942cdc1f84231fd6647621c2a0628732bfcc9caccc63ba3a1",
+      "bytes": 32355
+    },
+    "Assets/XRFoundation/Core/Foundation/SpeechVoice/Android/aitalk-release.aar": {
+      "sha256": "9d4b52a3b9888a0e3913b935ba80a2fda4cb0e4dfa9faeaddef4d562b1527bd4",
+      "bytes": 16555178
+    },
+    "Assets/XRFoundation/Core/Sdk/XR/Plugins/Android/libausbc-release.aar": {
+      "sha256": "136d28578a8db3d68c1430d3f553552d4bc0b567a404664f43a191350e574822",
+      "bytes": 393376
+    },
+    "Assets/XRFoundation/Core/Sdk/XR/Plugins/Android/libnative-release.aar": {
+      "sha256": "67c747a14f34ad03045dd38819dfe9061557d44eb8bde39aeb71480870287b60",
+      "bytes": 244932
+    },
+    "Assets/XRFoundation/Core/Sdk/XR/Plugins/Android/libuvc-release.aar": {
+      "sha256": "25b77761cb3751b35ac0810a389b944f176baf78cf028caf266df7d4ed4de562",
+      "bytes": 367143
+    },
+    "Assets/XRFoundation/Core/Sdk/XR/Plugins/Android/libuvccommon-release.aar": {
+      "sha256": "7a53ae103b1c05db8747a675c4129a3736729207822c63b7daaa0da174ef6d09",
+      "bytes": 1028851
+    },
+    "Assets/XRFoundation/Core/Sdk/XR/Plugins/Android/xvxrlib-release.aar": {
+      "sha256": "8724ff98866e25793588bfb06f0ef569a989d1b6564c5262a859e438fe3fdf10",
+      "bytes": 24922192
+    },
+    "Assets/XRFoundation/Core/Sdk/Xslam/Plugins/Android/XXPermissions-12.6.aar": {
+      "sha256": "7f0d2caa4984ae9eb2c76f40565b2dd59605fd709f10cb9b74736ce3819a3ede",
+      "bytes": 29163
+    },
+    "Assets/XRFoundation/Core/Sdk/Xslam/Plugins/Android/hand-release.aar": {
+      "sha256": "d6246eda1060e653661ce130bed50eea385f19777299729babf5a488ca6a0c2b",
+      "bytes": 5546
+    },
+    "Assets/XRFoundation/Core/Sdk/Xslam/Plugins/Android/handex-release.aar": {
+      "sha256": "7ac90128022a6d39e1e6830a63f6956c82689260913214a1d62aee059e6f5b40",
+      "bytes": 3274121
+    },
+    "Assets/XRFoundation/Core/Sdk/Xslam/Plugins/Android/jna.aar": {
+      "sha256": "a86d898a1d2a6a315a5ea036701804ce8f8508dca2f8ce1c304a56e51afd439b",
+      "bytes": 315052
+    },
+    "Assets/XRFoundation/Core/Sdk/Xslam/Plugins/Android/xvsdk-release.aar": {
+      "sha256": "a9d322d8aab91ccdba7695ecad87597a15c92af8783aeb9a941b6f034ef3c0fc",
+      "bytes": 181557829
+    },
+    "Packages/MixedReality/com.microsoft.mixedreality.toolkit.examples-2.8.3.tgz": {
+      "sha256": "18be849a4b6a2dce1c5c5e202c91b5e111cb4d93c06d3a6d924e49d85b74e9c2",
+      "bytes": 55195848
+    },
+    "Packages/MixedReality/com.microsoft.mixedreality.toolkit.extensions-2.8.3.tgz": {
+      "sha256": "d8113d419587e4496f86d9c9bee6c31c5b0198699e7e5611e7d5e6fef8ecef8a",
+      "bytes": 1131406
+    },
+    "Packages/MixedReality/com.microsoft.mixedreality.toolkit.foundation-2.8.3.tgz": {
+      "sha256": "93e78905de5b01d8fd6d404fab987af823794a605359e81fb65027b9ed0f7640",
+      "bytes": 11691469
+    },
+    "Packages/MixedReality/com.microsoft.mixedreality.toolkit.standardassets-2.8.3.tgz": {
+      "sha256": "ae5a0532e70a501d5ed67906f9e2a4ade583c9982acb3972b3899f420b65eaf2",
+      "bytes": 5328617
+    }
+  },
+  "packages": {
+    "com.coplaydev.unity-mcp": {
+      "source": "git",
+      "version": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
+      "hash": "30d22075093d1d35dfb0091c1c7550e9ad948577"
+    },
+    "com.microsoft.mixedreality.toolkit.examples": {
+      "source": "local-tarball",
+      "version": "file:MixedReality/com.microsoft.mixedreality.toolkit.examples-2.8.3.tgz"
+    },
+    "com.microsoft.mixedreality.toolkit.extensions": {
+      "source": "local-tarball",
+      "version": "file:MixedReality/com.microsoft.mixedreality.toolkit.extensions-2.8.3.tgz"
+    },
+    "com.microsoft.mixedreality.toolkit.foundation": {
+      "source": "local-tarball",
+      "version": "file:MixedReality/com.microsoft.mixedreality.toolkit.foundation-2.8.3.tgz"
+    },
+    "com.microsoft.mixedreality.toolkit.standardassets": {
+      "source": "local-tarball",
+      "version": "file:MixedReality/com.microsoft.mixedreality.toolkit.standardassets-2.8.3.tgz"
+    },
+    "com.unity.collab-proxy": {
+      "source": "registry",
+      "version": "2.7.1"
+    },
+    "com.unity.ext.nunit": {
+      "source": "registry",
+      "version": "1.0.6"
+    },
+    "com.unity.ide.visualstudio": {
+      "source": "registry",
+      "version": "2.0.23"
+    },
+    "com.unity.ide.vscode": {
+      "source": "registry",
+      "version": "1.2.5"
+    },
+    "com.unity.nuget.newtonsoft-json": {
+      "source": "registry",
+      "version": "3.2.1"
+    },
+    "com.unity.test-framework": {
+      "source": "registry",
+      "version": "1.1.33"
+    },
+    "com.unity.textmeshpro": {
+      "source": "registry",
+      "version": "3.0.7"
+    },
+    "com.unity.timeline": {
+      "source": "registry",
+      "version": "1.7.7"
+    },
+    "com.unity.ugui": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.ai": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.androidjni": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.animation": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.assetbundle": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.audio": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.cloth": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.director": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.imageconversion": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.imgui": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.jsonserialize": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.particlesystem": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.physics": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.physics2d": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.screencapture": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.subsystems": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.terrain": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.terrainphysics": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.tilemap": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.ui": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.uielements": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.umbra": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.unityanalytics": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.unitywebrequest": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.unitywebrequestassetbundle": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.unitywebrequestaudio": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.unitywebrequesttexture": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.unitywebrequestwww": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.vehicles": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.video": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.vr": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.wind": {
+      "source": "builtin",
+      "version": "1.0.0"
+    },
+    "com.unity.modules.xr": {
+      "source": "builtin",
+      "version": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "code": "en", "sample": "Fireworks", "pending": "Pending",
+  "fields": ["ID", "Natural-language request", "API and checks", "Status", "Device alias and firmware", "SDK and app versions and hashes", "Scene and mode", "Test conditions and control", "Observed value and unit", "Threshold and source", "Verdict", "Local evidence"],
+  "invalid": "Choose an existing project folder outside the extracted skill.",
+  "installed": "Installed in",
+  "unchanged": "This version is already installed. No files changed.",
+  "conflict": "Existing folder preserved. Back it up outside the skills directory first.",
+  "failed": "Installation check failed. Check the archive and destination.",
+  "next": "Open a new coding session and invoke"
+}
