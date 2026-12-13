@@ -4,6 +4,20 @@
 
 第一次接触 G2，可以直接让本机的编程助手带你开箱、连接眼镜、编译烟花，或用一句话改出自己的 APK。无需注册 HMS 开发平台。只做编译时，手边可以没有眼镜。
 
+## 从这里开始
+
+先选你想做的事。第一次用眼镜先装 Skill，已有开发环境可以直接复制单项提示词。
+
+| 入口 | 选择目标 |
+|---|---|
+| [G2 Skill](skills/g2-first-run-zh/SKILL.md) | 安装、连接、锁定 Unity 环境、从源码构建 APK |
+| [SDK Sample](SDK%20Sample/README.zh-CN.md) | 每次测一个接口或场景。先试转头、彩色相机或桌面检测 |
+| [Samples](Samples/README.zh-CN.md) | 复现并改造完整的小应用，查看团队分享格式 |
+
+[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40) · [接口说明](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Docs/API-Reference.md) · [核验范围与已知限制](SDK%20Sample/Verification.zh-CN.md)
+
+本仓库保存 Skill 与提示词，SDK 上游由 HMS-Unity 单独维护。只装 Skill 或只下载 v0.4.0 ZIP 时，请另开上面的提示词目录。
+
 ## 选一种安装方式
 
 ### 完整版 · 推荐第一次使用

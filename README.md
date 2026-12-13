@@ -4,6 +4,20 @@
 
 Use your coding agent to set up a G2, try a sample, or turn a short description into a new fireworks APK. You can build the first app before the headset arrives. No HMS developer account is required.
 
+## Start here
+
+Choose a goal. Install the skill for a first session or jump to a prompt in an existing setup.
+
+| Section | Goal |
+|---|---|
+| [G2 Skill](skills/g2-first-run-en/SKILL.md) | Install, pair, pin Unity and build an APK from source |
+| [SDK Sample](SDK%20Sample/README.md) | Check one capability at a time. Try head motion, RGB or planes |
+| [Samples](Samples/README.md) | Recreate or adapt small apps and use the sharing template |
+
+[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40) · [API reference](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Docs/API-Reference.md) · [Checks and limitations](SDK%20Sample/Verification.md)
+
+HMS-Unity maintains the SDK separately. When installing only a skill or downloading the v0.4.0 ZIP, open the prompt directories here separately.
+
 ## Install one language
 
 ### Full ZIP · recommended for a first build

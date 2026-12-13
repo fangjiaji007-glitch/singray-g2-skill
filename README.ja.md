@@ -4,6 +4,20 @@
 
 いつもの Codex や Claude Code に日本語で依頼して、G2 の初期設定やサンプルのビルドを進められます。**グラスが手元になくても、花火の文字・色・再生時間を変えた Android アプリ（APK）を作れます。** Unity のコードを手で書く必要も、新しい開発プラットフォームへの登録もありません。
 
+## 目的から選ぶ
+
+初めての場合はスキルを導入してください。導入済みなら目的のプロンプトから始められます。
+
+| 入口 | 目的 |
+|---|---|
+| [G2 Skill](skills/g2-first-run-ja/SKILL.md) | 導入、接続、Unity 環境の固定、APK のビルド |
+| [SDK Sample](SDK%20Sample/README.ja.md) | 一件ずつ確認。頭の動き、RGB 映像、机の平面検出から開始 |
+| [Samples](Samples/README.ja.md) | 小さなアプリを再現・変更し、共有方法を確認 |
+
+[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40) · [API リファレンス](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Docs/API-Reference.md) · [検証範囲と制限](SDK%20Sample/Verification.ja.md)
+
+SDK は HMS-Unity が別途管理します。スキル単体または v0.4.0 ZIP を利用する場合、上記のプロンプト集は別途開いてください。
+
 ## 1. スキルをインストールする
 
 ### 初めての方には Full 版がおすすめです
