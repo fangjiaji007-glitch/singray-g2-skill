@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 import sys
 import tempfile
+import time
 
 SOURCE = Path(__file__).resolve().parents[1]
 UI = json.loads((SOURCE / "scripts/language.json").read_text(encoding="utf-8"))
@@ -19,6 +20,21 @@ def digest(path):
         for part in iter(lambda: stream.read(1024*1024), b""):
             h.update(part)
     return h.hexdigest()
+
+
+def publish(stage, target):
+    """A newly copied APK can be held open briefly by another Windows process."""
+    deadline = time.monotonic() + 15
+    while True:
+        if target.exists() or target.is_symlink():
+            raise ValueError(UI["conflict"] + " " + str(target))
+        try:
+            stage.rename(target)
+            return
+        except OSError as exc:
+            if getattr(exc, "winerror", None) not in (5, 32, 33) or time.monotonic() >= deadline:
+                raise
+            time.sleep(0.5)
 
 
 def install(agent, project):
@@ -55,9 +71,7 @@ def install(agent, project):
             shutil.copyfile(SOURCE / key, out)
             if key in inventory and digest(out) != inventory[key]:
                 raise ValueError(UI["failed"] + " " + key)
-        if target.exists():
-            raise ValueError(UI["conflict"])
-        stage.rename(target)
+        publish(stage, target)
     print(UI["installed"], target)
 
 

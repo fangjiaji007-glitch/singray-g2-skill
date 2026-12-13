@@ -44,3 +44,8 @@ Both editions include the source, toolchain pins and reference criteria. Only th
 [Unboxing and pairing](skills/g2-first-run-en/references/device.md) · [Unity builds](skills/g2-first-run-en/references/build.md) · [Sample index](skills/g2-first-run-en/references/examples.md) · [82 test cards](skills/g2-first-run-en/references/probes.md) · [Measurements](skills/g2-first-run-en/references/measure.md) · [Maintainer guide](CONTRIBUTING.md)
 
 Try “Guide me through opening the first demo, one step at a time” or “Measure head movement for 10 seconds and explain each column.”
+
+## Two Windows checks
+
+- A large APK can briefly be held open by another program. The installer retries moving the verified directory for up to 15 seconds. If Windows still reports a locked file or error 267, close any open archive previews, extract to a fresh short local path and retry. Keep your existing skill until installation succeeds.
+- Unity's Android extension may scan ADB devices and stop the ADB server when the Editor closes, even in build-only mode. Use a separate workstation if another debugging session must remain uninterrupted. A build alone never confirms headset behavior.

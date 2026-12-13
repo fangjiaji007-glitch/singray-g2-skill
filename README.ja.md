@@ -55,3 +55,8 @@ PC 上でコマンドを実行できるエージェントを開きます。Codex
 ## 詳しい手順と開発者向け資料
 
 [スキルの入口](skills/g2-first-run-ja/SKILL.md) · [初期設定と接続](skills/g2-first-run-ja/references/device.md) · [Unity ビルドとトラブル対応](skills/g2-first-run-ja/references/build.md) · [サンプルと Hub の 14 機能](skills/g2-first-run-ja/references/examples.md) · [82 項目のテストカード](skills/g2-first-run-ja/references/probes.md) · [性能の測り方](skills/g2-first-run-ja/references/measure.md) · [公開 SDK の基準バージョン](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40) · [保守手順](CONTRIBUTING.md)
+
+## Windows での注意点
+
+- 大きな APK が他のプロセスで一時的に使用される場合があります。インストーラーは検証済みフォルダーの移動を最大 15 秒間再試行します。ファイルの使用中やエラー 267 が表示されたら、プレビューを閉じ、新しい短いローカルパスに展開し直してください。以前のスキルは残しておきます。
+- ビルドだけでも Unity の Android 拡張機能が ADB デバイスを検出し、終了時に ADB サーバーを停止することがあります。中断できないデバッグ作業がある場合は、別の PC をお使いください。グラスでの動作は別途検証が必要です。

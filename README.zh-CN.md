@@ -45,3 +45,8 @@ npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-firs
 - [82 张能力测试卡](skills/g2-first-run-zh/references/probes.md) · [实测记录方法](skills/g2-first-run-zh/references/measure.md) · [开发维护](CONTRIBUTING.md)
 
 可以继续说“我刚戴上眼镜，一步一步教我打开已有的 Demo”，或者“帮我测 10 秒头部转动，说明每一列数据的含义”。
+
+## 两个容易忽略的 Windows 细节
+
+- 大 APK 可能被其他进程短暂占用。安装器在移动已校验目录时最多重试 15 秒。如仍提示文件被占用或错误 267，先关闭压缩包预览，重新解压到新的本地短路径再试。请保留原有技能。
+- 即使只做编译，Unity 的 Android 扩展也可能扫描 ADB 设备并在退出时停止 ADB 服务。若电脑上有不可中断的设备调试任务，请使用独立工位构建。编译结果不代表眼镜上的运行效果。

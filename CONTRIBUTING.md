@@ -21,5 +21,6 @@
 py -3 -B tools/release.py --sync
 py -3 -B tools/release.py
 py -3 -B tools/test_customize.py
+py -3 -B tools/test_install.py
 py -3 -B tools/release.py --apk "D:\Approved\G2StarterFireworks.apk" --out "D:\Release\v0.4.0"
 ```
