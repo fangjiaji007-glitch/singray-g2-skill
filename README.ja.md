@@ -4,7 +4,18 @@
   <a href="https://www.hms-global.com/service/singray-ar"><img src="docs/assets/singray-g2.png" alt="HMS の産業用 AR グラス SiNGRAY G2。Unity と Android で開発" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://www.hms-global.com/">HMS 公式</a> &nbsp;·&nbsp; <a href="https://www.hms-global.com/service/singray-ar">G2 製品情報</a> &nbsp;·&nbsp; <a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">SDK</a> &nbsp;·&nbsp; <a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases">リリース</a></p>
+<table align="center">
+  <tr>
+    <th width="430"><a href="https://hms-g2-launch-partner-packagepack.pages.dev/#launch100">G2 Launch 100 の詳細を見る ↗</a></th>
+    <th width="430"><a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">G2 Native SDK を入手する ↗</a></th>
+  </tr>
+  <tr>
+    <td>先着 100 社を対象とした G2 の予約プログラムの特典と参加手順を確認できます。</td>
+    <td>Android ネイティブライブラリを入手し、Unity への導入手順、センサー API、サンプルシーンを確認できます。</td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://www.hms-global.com/">HMS 公式</a> &nbsp;·&nbsp; <a href="https://www.hms-global.com/service/singray-ar">G2 製品情報</a> &nbsp;·&nbsp; <a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases">リリース</a></p>
 
 # G2 First Run 開発ガイド
 

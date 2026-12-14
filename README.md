@@ -4,7 +4,18 @@
   <a href="https://www.hms-global.com/en/service/singray-ar"><img src="docs/assets/singray-g2.png" alt="SiNGRAY G2 AR glasses by HMS, for Unity and Android" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://www.hms-global.com/en">HMS website</a> &nbsp;·&nbsp; <a href="https://www.hms-global.com/en/service/singray-ar">G2 glasses</a> &nbsp;·&nbsp; <a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">SDK</a> &nbsp;·&nbsp; <a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases">Releases</a></p>
+<table align="center">
+  <tr>
+    <th width="430"><a href="https://hms-g2-launch-partner-packagepack.pages.dev/#launch100">Explore G2 Launch 100 ↗</a></th>
+    <th width="430"><a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">Open the G2 Native SDK ↗</a></th>
+  </tr>
+  <tr>
+    <td>See how the first 100 companies can join the G2 pre-order program and what membership includes.</td>
+    <td>Get the Android libraries, follow the Unity setup guide and explore sensor APIs and sample scenes.</td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://www.hms-global.com/en">HMS website</a> &nbsp;·&nbsp; <a href="https://www.hms-global.com/en/service/singray-ar">G2 glasses</a> &nbsp;·&nbsp; <a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases">Releases</a></p>
 
 # G2 First Run
 

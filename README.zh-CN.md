@@ -4,7 +4,18 @@
   <a href="https://www.hms-global.com/service/singray-ar"><img src="docs/assets/singray-g2.png" alt="HMS SiNGRAY G2 工业 AR 眼镜，支持 Unity 与 Android 开发" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://www.hms-global.com/">HMS 官网</a> &nbsp;·&nbsp; <a href="https://www.hms-global.com/service/singray-ar">G2 产品页</a> &nbsp;·&nbsp; <a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">Native SDK</a> &nbsp;·&nbsp; <a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases">版本发布</a></p>
+<table align="center">
+  <tr>
+    <th width="430"><a href="https://hms-g2-launch-partner-packagepack.pages.dev/#launch100">了解 G2 Launch 100 ↗</a></th>
+    <th width="430"><a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">获取 G2 Native SDK ↗</a></th>
+  </tr>
+  <tr>
+    <td>查看面向首批 100 家企业的 G2 预订计划、会员权益和参与流程（英文／日文）。</td>
+    <td>下载 Android 原生库，查看 Unity 接入指南、传感器接口和示例场景。</td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://www.hms-global.com/">HMS 官网</a> &nbsp;·&nbsp; <a href="https://www.hms-global.com/service/singray-ar">G2 产品页</a> &nbsp;·&nbsp; <a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases">版本发布</a></p>
 
 # G2 First Run 开发指南
 
