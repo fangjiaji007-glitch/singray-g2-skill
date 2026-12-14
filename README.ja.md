@@ -37,6 +37,31 @@ Codex や Claude Code に日本語で依頼して、SiNGRAY G2 の初期設定�
   </tbody>
 </table>
 
+## リポジトリの構成
+
+```text
+singray-g2-skill/
+├── README*.md                    # 3 言語のトップページ
+├── SDK Sample/                   # SDK テスト用プロンプト 100 件
+│   ├── README*.md                # 機能別のテスト一覧
+│   ├── en/, ja/, zh/             # 各言語 9 分野の手順（IMU、カメラ、深度など）
+│   └── Verification*.md          # プロンプトとソースコードのオフライン確認記録
+├── Samples/                      # アプリの作成ガイド
+│   ├── README*.md                # サンプル一覧
+│   └── Fireworks/                # 花火アプリのビルド手順と文字・配色・再生時間の変更方法
+├── skills/                       # Codex と Claude Code 用のスキル
+│   └── g2-first-run-{en,ja,zh}/  # いずれか 1 言語を選択。各パッケージの内容は共通
+│       ├── SKILL.md              # エージェントが最初に読む手順書
+│       ├── Install-*.cmd         # エージェント別の Windows インストーラー
+│       ├── references/           # 接続、ビルド、作例、計測方法、82 件のチェック
+│       ├── assets/               # 花火、IMU、RGB カメラの C# ソースコード
+│       ├── scripts/              # 環境構築、ビルド、端末確認用のスクリプトと設定
+│       └── files.json            # パッケージ内のファイル一覧
+├── docs/assets/                  # トップページの画像
+├── tools/                        # カスタマイズ、テスト、リリース用の保守スクリプト
+└── CONTRIBUTING.md               # 3 言語の更新手順とリリース時の確認事項
+```
+
 ## クイックスタート
 
 **Windows x64** と **Python 3.8 以上**を用意してください。[日本語の Lite 版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-ja-Lite.zip) にはスキル、花火サンプルのソース、検証用データが含まれます。APK のビルドには Git、Git LFS、ライセンス認証済みの Unity が必要です。

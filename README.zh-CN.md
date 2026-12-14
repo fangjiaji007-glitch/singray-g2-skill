@@ -37,6 +37,31 @@
   </tbody>
 </table>
 
+## 仓库目录结构
+
+```text
+singray-g2-skill/
+├── README*.md                    # 三语首页
+├── SDK Sample/                   # 100 条 SDK 测试提示词
+│   ├── README*.md                # 按功能查找测试
+│   ├── en/, ja/, zh/             # 每种语言各有 9 个主题文件，如 IMU、相机、深度
+│   └── Verification*.md          # 提示词与源码的离线核对记录
+├── Samples/                      # 应用示例指南
+│   ├── README*.md                # 示例索引
+│   └── Fireworks/                # 双色烟花的构建步骤和文字、配色、时长调整方法
+├── skills/                       # 供 Codex 和 Claude Code 使用的技能包
+│   └── g2-first-run-{en,ja,zh}/  # 三选一，下面以单个语言包为例
+│       ├── SKILL.md              # 编程助手首先读取的操作说明
+│       ├── Install-*.cmd         # Windows 安装入口，按助手选择
+│       ├── references/           # 设备连接、构建、示例、测量和 82 项检查
+│       ├── assets/               # 烟花、IMU 和 RGB 相机的 C# 源码
+│       ├── scripts/              # 环境配置、构建和设备检查脚本及配置文件
+│       └── files.json            # 技能包文件清单
+├── docs/assets/                  # 首页图片
+├── tools/                        # 维护者用来定制、测试和打包发布的脚本
+└── CONTRIBUTING.md               # 三语同步与发布检查步骤
+```
+
 ## 快速开始
 
 在 **Windows x64** 上准备好 **Python 3.8 或更高版本**。[中文轻量版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-zh-Lite.zip) 包含 Skill、烟花样例源码和构建校验基准。在本机编译 APK 还需要 Git、Git LFS 和已激活的 Unity。

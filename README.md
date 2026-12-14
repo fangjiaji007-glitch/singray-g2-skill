@@ -37,6 +37,31 @@ Use Codex or Claude Code to set up your SiNGRAY G2, check a sensor or build a Un
   </tbody>
 </table>
 
+## Repository layout
+
+```text
+singray-g2-skill/
+├── README*.md                    # Home pages in three languages
+├── SDK Sample/                   # 100 SDK test prompts
+│   ├── README*.md                # Find tests by feature
+│   ├── en/, ja/, zh/             # 9 topics per language, including motion, camera and depth
+│   └── Verification*.md          # Offline review of prompts and source code
+├── Samples/                      # App walkthroughs
+│   ├── README*.md                # Example index
+│   └── Fireworks/                # Build the fireworks demo and change text, colors and duration
+├── skills/                       # Skills for Codex and Claude Code
+│   └── g2-first-run-{en,ja,zh}/  # Choose one language. Each package contains the following
+│       ├── SKILL.md              # Instructions the agent reads first
+│       ├── Install-*.cmd         # Windows installers for each agent
+│       ├── references/           # Pairing, builds, examples, measurements and 82 checks
+│       ├── assets/               # C# source for fireworks, IMU and RGB camera examples
+│       ├── scripts/              # Setup, build and device check scripts and settings
+│       └── files.json            # Package file list
+├── docs/assets/                  # Home page images
+├── tools/                        # Maintainer scripts for customization, tests and releases
+└── CONTRIBUTING.md               # Translation and release checklist
+```
+
 ## Quick start
 
 Use **Windows x64** and **Python 3.8+**. The [English Lite ZIP v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-en-Lite.zip) contains the skill, Fireworks source and reference checks. Build the APK locally with Git, Git LFS and a licensed Unity Editor.
