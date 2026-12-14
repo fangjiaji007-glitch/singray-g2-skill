@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" lang="en" width="900" height="204" viewBox="0 0 900 204">
-<style>@media(prefers-color-scheme:dark){text{fill:#ff707b}}</style>
-<g font-family='Arial, "Microsoft YaHei", "Yu Gothic", sans-serif' font-weight="700" fill="#C8102E">
-<text x="2" y="32" font-size="29">Send this link to your AI agent and build your first G2 app</text>
-<text x="2" y="72" font-size="20">You can skip the docs for now. We wrote this project for AI coding agents. Send the</text>
-<text x="2" y="104" font-size="20">message below to Codex, Gemini, Claude or your preferred agent. It can guide you</text>
-<text x="2" y="136" font-size="20">through setup and your first demo. Then describe what you want to make next in your</text>
-<text x="2" y="168" font-size="20">own words.</text>
-</g></svg>
