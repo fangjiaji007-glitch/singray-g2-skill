@@ -4,6 +4,8 @@
   <a href="https://www.youtube.com/watch?v=xsqhoHyesOI"><img src="docs/assets/g2-video.svg" alt="点击观看 SiNGRAY G2 官方介绍视频（YouTube，英文）" width="100%"></a>
 </p>
 
+<h2 align="center"><a href="START-HERE.zh-CN.md">📖 从这里开始 · 用 AI 做出你的第一个 G2 应用 →</a></h2>
+
 <table align="center">
   <tr>
     <th width="430"><a href="https://hms-g2-launch-partner-packagepack.pages.dev/#launch100">了解 G2 Launch 100 ↗</a></th>
@@ -20,10 +22,6 @@
 # G2 First Run 开发指南
 
 用中文告诉 Codex 或 Claude Code 你想做什么。它可以带你连接 SiNGRAY G2、检查传感器，或用 Unity 编译应用。眼镜还没到手，也能先在电脑上生成第一个 Android APK。
-
-> **[如何使用本项目 ↗](how-to-use.html)**
->
-> 第一次使用？打开链接，点击右上角的 **Download raw file**（下载图标），保存后双击 HTML 文件。可切换中、日、英三语，按步骤从安装 Skill 到验证第一个应用。
 
 <table>
   <thead>
@@ -57,7 +55,7 @@
 ```text
 singray-g2-skill/
 ├── README*.md                    # 三语首页
-├── how-to-use.html               # 三语新手指南（下载后打开）
+├── START-HERE*.md                # 新手指南 · EN / 中文 / 日本語
 ├── SDK Sample/                   # 100 条 SDK 测试提示词
 │   ├── README*.md                # 按功能查找测试
 │   ├── en/, ja/, zh/             # 每种语言各有 9 个主题文件，如 IMU、相机、深度
