@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="zh" width="900" height="175" viewBox="0 0 900 175">
+<style>@media(prefers-color-scheme:dark){text{fill:#ff707b}}</style>
+<g font-family='Arial, "Microsoft YaHei", "Yu Gothic", sans-serif' font-weight="700" fill="#C8102E">
+<text x="2" y="35" font-size="32">把这个链接发给 AI，开始做你的第一个 G2 应用</text>
+<text x="2" y="75" font-size="20">不用先读文档。这个项目就是写给 AI 编程助手的。</text>
+<text x="2" y="107" font-size="20">把下面这段话发给你常用的 Codex、Gemini、Claude 或其他 AI 助手，让它带你配好环境、</text>
+<text x="2" y="139" font-size="20">做出第一个 Demo。接下来，想做什么，用自己的话告诉它就好。</text>
+</g></svg>

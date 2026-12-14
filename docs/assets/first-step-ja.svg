@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" width="900" height="216" viewBox="0 0 900 216">
+<style>@media(prefers-color-scheme:dark){text{fill:#ff707b}}</style>
+<g font-family='Arial, "Microsoft YaHei", "Yu Gothic", sans-serif' font-weight="700" fill="#C8102E">
+<text x="2" y="35" font-size="32">いつもの AI にリンクを送って、最初の G2 アプリを作ろ</text>
+<text x="2" y="76" font-size="32">う</text>
+<text x="2" y="116" font-size="20">資料を先に読む必要はありません。このプロジェクトは AI コーディングエージェント向けに</text>
+<text x="2" y="148" font-size="20">書かれています。以下の文を Codex、Gemini、Claude などに送ると、環境構築から最初の</text>
+<text x="2" y="180" font-size="20">デモ作成まで案内してくれます。あとは作りたいものを自分の言葉で伝えてください。</text>
+</g></svg>

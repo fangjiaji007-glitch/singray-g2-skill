@@ -1,8 +1,9 @@
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <strong>简体中文</strong></p>
 
-## 把这个链接发给 AI，开始做你的第一个 G2 应用
-
-不用先读文档。这个项目就是写给 AI 编程助手的。把下面这段话发给你常用的 Codex、Gemini、Claude 或其他 AI 助手，让它带你配好环境、做出第一个 Demo。接下来，想做什么，用自己的话告诉它就好。
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/assets/first-step-zh-mobile.svg">
+  <img width="100%" src="docs/assets/first-step-zh.svg" alt="把这个链接发给 AI，开始做你的第一个 G2 应用 — 不用先读文档。这个项目就是写给 AI 编程助手的。把下面这段话发给你常用的 Codex、Gemini、Claude 或其他 AI 助手，让它带你配好环境、做出第一个 Demo。接下来，想做什么，用自己的话告诉它就好。">
+</picture>
 
 ```text
 https://github.com/fangjiaji007-glitch/singray-g2-skill

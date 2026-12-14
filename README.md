@@ -1,8 +1,9 @@
 <p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a></p>
 
-## Send this link to your AI agent and build your first G2 app
-
-You can skip the docs for now. We wrote this project for AI coding agents. Send the message below to Codex, Gemini, Claude or your preferred agent. It can guide you through setup and your first demo. Then describe what you want to make next in your own words.
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/assets/first-step-en-mobile.svg">
+  <img width="100%" src="docs/assets/first-step-en.svg" alt="Send this link to your AI agent and build your first G2 app — You can skip the docs for now. We wrote this project for AI coding agents. Send the message below to Codex, Gemini, Claude or your preferred agent. It can guide you through setup and your first demo. Then describe what you want to make next in your own words.">
+</picture>
 
 ```text
 https://github.com/fangjiaji007-glitch/singray-g2-skill
