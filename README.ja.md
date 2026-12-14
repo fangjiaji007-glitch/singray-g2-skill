@@ -4,7 +4,9 @@
 
 **[資料を先に読む必要はありません。このプロジェクトは AI コーディングエージェント向けに書かれています。以下の文を Codex、Gemini、Claude などに送ると、環境構築から最初のデモ作成まで案内してくれます。あとは作りたいものを自分の言葉で伝えてください。](START-HERE.ja.md)**
 
-<strong><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/issues/new">お困りの際は <img src="docs/assets/issue.svg" width="16" height="16" alt=""> Issues から、操作手順、バージョン、エラー全文などをできるだけ詳しくお知らせください。公開前に機密情報を削除してください。作者ができるだけ早く返信します。</a></strong>
+<strong><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/issues/new">お困りの際は Issues から、操作手順、バージョン、エラー全文などをできるだけ詳しくお知らせください。公開前に機密情報を削除してください。作者ができるだけ早く返信します。</a></strong>
+
+<p align="center"><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/issues/new"><img src="docs/assets/open-issue-ja.svg" width="192" height="44" alt="Issue を作成"></a></p>
 
 ```text
 https://github.com/fangjiaji007-glitch/singray-g2-skill

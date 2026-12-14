@@ -4,7 +4,9 @@
 
 **[You can skip the docs for now. We wrote this project for AI coding agents. Send the message below to Codex, Gemini, Claude or your preferred agent. It can guide you through setup and your first demo. Then describe what you want to make next in your own words.](START-HERE.md)**
 
-<strong><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/issues/new">Need help? Open a report in <img src="docs/assets/issue.svg" width="16" height="16" alt=""> Issues with as much detail as possible, including your steps, versions and full error message. Remove sensitive information before posting. The author will reply as soon as possible.</a></strong>
+<strong><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/issues/new">Need help? Open a report in Issues with as much detail as possible, including your steps, versions and full error message. Remove sensitive information before posting. The author will reply as soon as possible.</a></strong>
+
+<p align="center"><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/issues/new"><img src="docs/assets/open-issue-en.svg" width="204" height="44" alt="Open an issue"></a></p>
 
 ```text
 https://github.com/fangjiaji007-glitch/singray-g2-skill

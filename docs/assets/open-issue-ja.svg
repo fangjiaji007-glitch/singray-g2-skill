@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="44" viewBox="0 0 192 44">
+  <rect x=".5" y=".5" width="191" height="43" rx="9" fill="#0969da" stroke="#0555b6"/>
+  <circle cx="23" cy="22" r="8" fill="none" stroke="white" stroke-width="2"/>
+  <circle cx="23" cy="22" r="1.8" fill="white"/>
+  <text x="96.0" y="28" fill="white" font-family="Arial, Microsoft YaHei, Yu Gothic, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Issue を作成</text>
+  <path d="M163 28l12-12m-11 0h11v11" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>
