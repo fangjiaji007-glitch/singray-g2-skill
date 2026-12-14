@@ -1,17 +1,15 @@
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>日本語</strong> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a></p>
 
 <p align="center">
-  <a href="https://www.hms-global.com/service/singray-ar"><img src="docs/assets/singray-g2.png" alt="HMS の産業用 AR グラス SiNGRAY G2。Unity と Android で開発" width="100%"></a>
+  <a href="https://www.youtube.com/watch?v=xsqhoHyesOI"><img src="docs/assets/g2-video.svg" alt="YouTube で SiNGRAY G2 の紹介動画を見る（英語）" width="100%"></a>
 </p>
 
 <table align="center">
   <tr>
-    <th width="270"><a href="https://www.youtube.com/watch?v=xsqhoHyesOI">▶ G2 の紹介動画を見る</a></th>
-    <th width="295"><a href="https://hms-g2-launch-partner-packagepack.pages.dev/#launch100">G2 Launch 100 の詳細を見る ↗</a></th>
-    <th width="295"><a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">G2 Native SDK を入手する ↗</a></th>
+    <th width="430"><a href="https://hms-g2-launch-partner-packagepack.pages.dev/#launch100">G2 Launch 100 の詳細を見る ↗</a></th>
+    <th width="430"><a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">G2 Native SDK を入手する ↗</a></th>
   </tr>
   <tr>
-    <td align="center"><a href="https://www.youtube.com/watch?v=xsqhoHyesOI"><img src="https://i.ytimg.com/vi/xsqhoHyesOI/maxresdefault.jpg" width="250" alt="SiNGRAY G2 公式動画（英語）"></a><br><sub>SiNGRAY G2 公式動画（英語） · YouTube</sub></td>
     <td>先着 100 社を対象とした G2 の予約プログラムの特典と参加手順を確認できます。</td>
     <td>Android ネイティブライブラリを入手し、Unity への導入手順、センサー API、サンプルシーンを確認できます。</td>
   </tr>
