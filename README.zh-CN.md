@@ -4,6 +4,8 @@
 
 **[不用先读文档。这个项目就是写给 AI 编程助手的。把下面这段话发给你常用的 Codex、Gemini、Claude 或其他 AI 助手，让它带你配好环境、做出第一个 Demo。接下来，想做什么，用自己的话告诉它就好。](START-HERE.zh-CN.md)**
 
+<strong><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/issues/new">遇到问题？请在 <img src="docs/assets/issue.svg" width="16" height="16" alt=""> Issues 中提交反馈，尽量附上操作步骤、版本号和完整报错。公开前请隐去敏感信息，作者会尽快回复。</a></strong>
+
 ```text
 https://github.com/fangjiaji007-glitch/singray-g2-skill
 请先阅读这个项目，用中文一步步带我配置开发环境，从源码编译并验证第一个 G2 烟花 Demo。

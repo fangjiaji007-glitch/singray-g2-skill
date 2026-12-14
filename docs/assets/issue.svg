@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <style>svg{color:#59636e}@media(prefers-color-scheme:dark){svg{color:#b1bac4}}</style>
+  <circle cx="8" cy="8" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="8" cy="8" r="1.5" fill="currentColor"/>
+</svg>
