@@ -1,5 +1,14 @@
 <p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a></p>
 
+## Send this link to your AI agent and build your first G2 app
+
+You can skip the docs for now. We wrote this project for AI coding agents. Send the message below to Codex, Gemini, Claude or your preferred agent. It can guide you through setup and your first demo. Then describe what you want to make next in your own words.
+
+```text
+https://github.com/fangjiaji007-glitch/singray-g2-skill
+Read this project and walk me through setting up my environment, building the first G2 fireworks demo from source and verifying the build.
+```
+
 <p align="center">
   <a href="https://www.youtube.com/watch?v=xsqhoHyesOI"><img src="docs/assets/g2-video.svg" alt="Watch the SiNGRAY G2 introduction on YouTube (English)" width="100%"></a>
 </p>

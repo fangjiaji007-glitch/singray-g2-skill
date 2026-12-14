@@ -1,5 +1,14 @@
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>日本語</strong> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a></p>
 
+## いつもの AI にリンクを送って、最初の G2 アプリを作ろう
+
+資料を先に読む必要はありません。このプロジェクトは AI コーディングエージェント向けに書かれています。以下の文を Codex、Gemini、Claude などに送ると、環境構築から最初のデモ作成まで案内してくれます。あとは作りたいものを自分の言葉で伝えてください。
+
+```text
+https://github.com/fangjiaji007-glitch/singray-g2-skill
+このプロジェクトを読み、開発環境の準備から最初の G2 花火デモのビルドと検証まで、日本語で一歩ずつ案内してください。
+```
+
 <p align="center">
   <a href="https://www.youtube.com/watch?v=xsqhoHyesOI"><img src="docs/assets/g2-video.svg" alt="YouTube で SiNGRAY G2 の紹介動画を見る（英語）" width="100%"></a>
 </p>
