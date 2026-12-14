@@ -22,7 +22,7 @@ Use Codex or Claude Code to set up your SiNGRAY G2, check a sensor or build a Un
     <tr>
       <td><a href="skills/g2-first-run-en/SKILL.md"><strong>G2 Skill</strong></a></td>
       <td>Set up your PC and pair your G2</td>
-      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-en-Full.zip"><strong>Download ZIP</strong></a></td>
+      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-en-Lite.zip"><strong>Download ZIP</strong></a></td>
     </tr>
     <tr>
       <td><a href="SDK%20Sample/README.md"><strong>SDK Sample</strong></a></td>
@@ -39,9 +39,9 @@ Use Codex or Claude Code to set up your SiNGRAY G2, check a sensor or build a Un
 
 ## Quick start
 
-Use **Windows x64** with **Python 3.8+**. The [Full ZIP v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-en-Full.zip) (255 MiB) includes the skill, sample source and a reference APK. For a source build you also need Git, Git LFS and a licensed Unity Editor.
+Use **Windows x64** and **Python 3.8+**. The [English Lite ZIP v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-en-Lite.zip) contains the skill, Fireworks source and reference checks. Build the APK locally with Git, Git LFS and a licensed Unity Editor.
 
-1. Compare the ZIP digest with [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/SHA256SUMS.txt), then extract the entire archive.
+1. Compare the ZIP digest with [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/SHA256SUMS.txt), then extract the entire archive.
 2. Double-click `Install-Codex.cmd` or `Install-Claude-Code.cmd`. This installs the skill for the current user.
 3. Start a new local session. Select `$g2-first-run-en` in Codex or `/g2-first-run-en` in Claude Code and paste the request below.
 
@@ -63,10 +63,10 @@ Do not connect the glasses yet.
 From the download folder, run the following command in PowerShell. Match its SHA-256 to the line for your language.
 
 ```powershell
-Get-FileHash .\G2-First-Run-0.4.0-en-Full.zip -Algorithm SHA256
+Get-FileHash .\G2-First-Run-0.4.0-en-Lite.zip -Algorithm SHA256
 ```
 
-Private release links require repository access. You can also obtain the archive and a trusted checksum directly from your provider. No HMS developer account is required. The installer copies one language edition and leaves existing installations with different content untouched. Back up the old copy outside the skill directory before upgrading.
+Download the ZIP without signing in to GitHub or registering with HMS. The installer copies one language edition and leaves existing installations with different content untouched. Back up the old copy outside the skill directory before upgrading.
 
 For a project-only install, replace `D:\G2Demo` with your existing project folder. Run one command from the extracted skill directory.
 
@@ -85,7 +85,7 @@ Other local agents can follow the extracted [SKILL.md](skills/g2-first-run-en/SK
 <details>
 <summary>Install the lightweight skill with one command</summary>
 
-With Node.js and Git read access, run one command from your project. The [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) copies the default branch. Back up any same-name skill before using `-y`.
+With Node.js and Git installed, run one command from your project. The [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) copies the default branch. Back up any same-name skill before using `-y`.
 
 [Codex](https://developers.openai.com/codex/skills/)
 
@@ -99,7 +99,7 @@ npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-firs
 npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-first-run-en --agent claude-code --copy -y
 ```
 
-The lightweight install and GitHub’s automatic source ZIP include the sample source and reference checks. Only the Full release ZIP includes the prebuilt APK.
+The command and the Lite ZIP install the same skill. Both include the build checks. Neither includes a prebuilt APK.
 
 </details>
 

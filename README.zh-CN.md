@@ -22,7 +22,7 @@
     <tr>
       <td><a href="skills/g2-first-run-zh/SKILL.md"><strong>G2 Skill</strong></a></td>
       <td>配置 Windows 开发环境，连接眼镜</td>
-      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-zh-Full.zip"><strong>下载 ZIP</strong></a></td>
+      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-zh-Lite.zip"><strong>下载 ZIP</strong></a></td>
     </tr>
     <tr>
       <td><a href="SDK%20Sample/README.zh-CN.md"><strong>SDK Sample</strong></a></td>
@@ -39,9 +39,9 @@
 
 ## 快速开始
 
-在 **Windows x64** 上准备好 **Python 3.8 或更高版本**。[中文完整版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-zh-Full.zip) 约 255 MiB，含 Skill、样例源码和参考 APK。编译源码还需要 Git、Git LFS 和已激活的 Unity。
+在 **Windows x64** 上准备好 **Python 3.8 或更高版本**。[中文轻量版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-zh-Lite.zip) 包含 Skill、烟花样例源码和构建校验基准。在本机编译 APK 还需要 Git、Git LFS 和已激活的 Unity。
 
-1. 对照 [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/SHA256SUMS.txt) 核对 ZIP 的校验值，然后完整解压。
+1. 对照 [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/SHA256SUMS.txt) 核对 ZIP 的校验值，然后完整解压。
 2. 按使用的助手双击 `Install-Codex.cmd` 或 `Install-Claude-Code.cmd`，安装到当前用户的技能目录。
 3. 在本机打开新会话。Codex 选 `$g2-first-run-zh`，Claude Code 选 `/g2-first-run-zh`，再粘贴下面的请求。
 
@@ -60,10 +60,10 @@
 在下载目录打开 PowerShell，执行以下命令，核对清单中同名文件的 SHA-256。
 
 ```powershell
-Get-FileHash .\G2-First-Run-0.4.0-zh-Full.zip -Algorithm SHA256
+Get-FileHash .\G2-First-Run-0.4.0-zh-Lite.zip -Algorithm SHA256
 ```
 
-私有发布页需要仓库权限。没有权限时，可以直接向交付人员索取 ZIP 和可信校验值，无需注册 HMS 开发者账号。安装器只复制所选语言，发现内容不同的同名目录会保留原文件。升级前先把旧版备份到技能目录外。
+下载 ZIP 无需登录 GitHub 或注册 HMS 账号。安装器只复制所选语言，发现内容不同的同名目录会保留原文件。升级前先把旧版备份到技能目录外。
 
 只给某个项目安装时，先把路径换成已存在的项目目录，在解压后的 Skill 目录中选一条执行。
 
@@ -82,7 +82,7 @@ py -3 -B scripts/install.py --agent claude-code --project "D:\G2Demo"
 <details>
 <summary>用一条命令安装轻量版</summary>
 
-已安装 Node.js 且 Git 能读取本仓库时，在目标项目中选一条执行。[Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) 会从默认分支复制 Skill。使用 `-y` 前先备份同名技能。
+装好 Node.js 和 Git 后，在目标项目中选一条命令执行。[Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) 会从默认分支复制 Skill。使用 `-y` 前先备份同名技能。
 
 [Codex](https://developers.openai.com/codex/skills/)
 
@@ -96,7 +96,7 @@ npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-firs
 npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-first-run-zh --agent claude-code --copy -y
 ```
 
-轻量安装和 GitHub 自动生成的源码 ZIP 都有样例源码和验证标准。只有发布页的完整版 ZIP 附带预编译参考 APK。
+命令行和轻量版 ZIP 安装的 Skill 相同，都包含构建校验基准。APK 需要在本机编译。
 
 </details>
 

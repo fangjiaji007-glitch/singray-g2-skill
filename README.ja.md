@@ -22,7 +22,7 @@ Codex や Claude Code に日本語で依頼して、SiNGRAY G2 の初期設定�
     <tr>
       <td><a href="skills/g2-first-run-ja/SKILL.md"><strong>G2 Skill</strong></a></td>
       <td>Windows の環境を整えて G2 を接続</td>
-      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-ja-Full.zip"><strong>Full ZIP</strong></a></td>
+      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-ja-Lite.zip"><strong>Full ZIP</strong></a></td>
     </tr>
     <tr>
       <td><a href="SDK%20Sample/README.ja.md"><strong>SDK Sample</strong></a></td>
@@ -39,9 +39,9 @@ Codex や Claude Code に日本語で依頼して、SiNGRAY G2 の初期設定�
 
 ## クイックスタート
 
-**Windows x64** と **Python 3.8 以上**を使います。[日本語の Full 版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-ja-Full.zip)（約 255 MiB）にはスキル、ソース、比較用 APK が入っています。ビルドには Git、Git LFS、ライセンス認証済みの Unity も必要です。
+**Windows x64** と **Python 3.8 以上**を用意してください。[日本語の Lite 版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-ja-Lite.zip) にはスキル、花火サンプルのソース、検証用データが含まれます。APK のビルドには Git、Git LFS、ライセンス認証済みの Unity が必要です。
 
-1. [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/SHA256SUMS.txt) と ZIP のハッシュ値を照合し、ZIP をすべて展開します。
+1. [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/SHA256SUMS.txt) と ZIP のハッシュ値を照合し、ZIP をすべて展開します。
 2. お使いのエージェントに合わせて `Install-Codex.cmd` または `Install-Claude-Code.cmd` をダブルクリックします。現在のユーザーにスキルが追加されます。
 3. PC で新しい会話を開き、Codex では `$g2-first-run-ja`、Claude Code では `/g2-first-run-ja` を指定して、次の依頼文を貼り付けます。
 
@@ -61,10 +61,10 @@ Codex や Claude Code に日本語で依頼して、SiNGRAY G2 の初期設定�
 ダウンロード先で次の PowerShell コマンドを実行します。SHA-256 を日本語版のファイル名に対応する値と照合してください。
 
 ```powershell
-Get-FileHash .\G2-First-Run-0.4.0-ja-Full.zip -Algorithm SHA256
+Get-FileHash .\G2-First-Run-0.4.0-ja-Lite.zip -Algorithm SHA256
 ```
 
-非公開リリースのダウンロードには閲覧権限が必要です。配布担当者から ZIP と信頼できるハッシュ値を直接受け取ることもできます。HMS 開発者アカウントは不要です。インストーラーは選んだ言語だけを導入し、内容が異なる同名フォルダーは残します。更新前にスキルの保存先以外へバックアップしてください。
+GitHub へのログインや HMS のアカウント登録は不要です。インストーラーは選んだ言語だけを導入し、内容が異なる同名フォルダーは残します。更新前にスキルの保存先以外へバックアップしてください。
 
 プロジェクトだけに導入する場合は、展開したスキルのフォルダーで、作成済みのプロジェクトを指定していずれかを実行します。
 
@@ -83,7 +83,7 @@ py -3 -B scripts/install.py --agent claude-code --project "D:\G2Demo"
 <details>
 <summary>軽量版をコマンドで導入する</summary>
 
-Node.js とリポジトリの読み取り権限があれば、プロジェクト内で次のどちらかを実行できます。[Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) は既定のブランチからコピーします。`-y` の使用前に同名のスキルをバックアップしてください。
+Node.js と Git をインストールし、プロジェクト内で次のどちらかを実行してください。[Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) は既定のブランチからコピーします。`-y` の使用前に同名のスキルをバックアップしてください。
 
 [Codex](https://developers.openai.com/codex/skills/)
 
@@ -97,7 +97,7 @@ npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-firs
 npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-first-run-ja --agent claude-code --copy -y
 ```
 
-軽量版と GitHub の自動生成 ZIP にはサンプルのソースと検証基準が入っています。ビルド済み APK の同梱は Full 版のみです。
+コマンドと Lite 版 ZIP で導入されるスキルは同じです。どちらにもビルドの検証用データが含まれます。APK は手元の PC でビルドします。
 
 </details>
 

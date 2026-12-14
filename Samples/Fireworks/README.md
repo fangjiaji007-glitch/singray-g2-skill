@@ -22,4 +22,4 @@ Codex produced separate baseline and custom APKs for all three configurations. T
 
 The teaching source ships with this skill. Debug builds share `com.singray.starter.fireworks`. The SDK declares camera, microphone and location permissions among others. Build-only requests do not install an app. Before deploying confirm the target, signature, permissions and data. Do not automatically uninstall an existing app.
 
-[Samples](../README.md) · [G2 First Run](../../README.md) · [Full v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.0)
+[Samples](../README.md) · [G2 First Run](../../README.md) · [Lite v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.0-lite)
