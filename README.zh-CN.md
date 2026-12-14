@@ -41,9 +41,9 @@
       <td><a href="SDK%20Sample/zh/02-motion.md#test-18-1">测 IMU</a></td>
     </tr>
     <tr>
-      <td><a href="Samples/README.zh-CN.md"><strong>Samples</strong></a></td>
+      <td><a href="Demo/README.zh-CN.md"><strong>Demo</strong></a></td>
       <td>调整应用的文字、配色和播放时长</td>
-      <td><a href="Samples/Fireworks/README.zh-CN.md">双色烟花</a></td>
+      <td><a href="Demo/Fireworks/README.zh-CN.md">双色烟花</a></td>
     </tr>
   </tbody>
 </table>
@@ -57,7 +57,7 @@ singray-g2-skill/
 │   ├── README*.md                # 按功能查找测试
 │   ├── en/, ja/, zh/             # 每种语言各有 9 个主题文件，如 IMU、相机、深度
 │   └── Verification*.md          # 提示词与源码的离线核对记录
-├── Samples/                      # 应用示例指南
+├── Demo/                         # 应用示例指南
 │   ├── README*.md                # 示例索引
 │   └── Fireworks/                # 双色烟花的构建步骤和文字、配色、时长调整方法
 ├── skills/                       # 供 Codex 和 Claude Code 使用的技能包

@@ -41,9 +41,9 @@ Codex や Claude Code に日本語で依頼して、SiNGRAY G2 の初期設定�
       <td><a href="SDK%20Sample/ja/02-motion.md#test-18-1">IMU 計測</a></td>
     </tr>
     <tr>
-      <td><a href="Samples/README.ja.md"><strong>Samples</strong></a></td>
+      <td><a href="Demo/README.ja.md"><strong>Demo</strong></a></td>
       <td>サンプルの文字、配色、再生時間を変更</td>
-      <td><a href="Samples/Fireworks/README.ja.md">花火</a></td>
+      <td><a href="Demo/Fireworks/README.ja.md">花火</a></td>
     </tr>
   </tbody>
 </table>
@@ -57,7 +57,7 @@ singray-g2-skill/
 │   ├── README*.md                # 機能別のテスト一覧
 │   ├── en/, ja/, zh/             # 各言語 9 分野の手順（IMU、カメラ、深度など）
 │   └── Verification*.md          # プロンプトとソースコードのオフライン確認記録
-├── Samples/                      # アプリの作成ガイド
+├── Demo/                         # アプリの作成ガイド
 │   ├── README*.md                # サンプル一覧
 │   └── Fireworks/                # 花火アプリのビルド手順と文字・配色・再生時間の変更方法
 ├── skills/                       # Codex と Claude Code 用のスキル

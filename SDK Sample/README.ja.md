@@ -48,4 +48,4 @@ G2 First Run で 18.1「頭を回すので慣性センサーの値を集計し�
 
 連続テストではこのフォルダーの GitHub リンクかローカルパスを渡してください。単体テストなら枠内だけで使えます。
 
-[API の範囲と検証記録](Verification.ja.md)　·　[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40)　·　[Samples](../Samples/README.ja.md)
+[API の範囲と検証記録](Verification.ja.md)　·　[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40)　·　[Demo](../Demo/README.ja.md)

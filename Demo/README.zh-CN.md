@@ -1,6 +1,6 @@
 [English](README.md) · [日本語](README.ja.md) · **简体中文**
 
-# Samples · 让客户改出自己的小应用
+# Demo · 让客户改出自己的小应用
 
 这里放可以完整演示的小应用。想知道一个传感器有没有返回数据，请去 [SDK Sample](../SDK%20Sample/README.zh-CN.md)。
 

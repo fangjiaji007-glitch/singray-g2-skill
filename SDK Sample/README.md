@@ -54,4 +54,4 @@ Resume at the first incomplete item.
 
 For a sequence, give the agent this folder’s GitHub link or local path. A single test needs only its prompt.
 
-[API coverage and verification](Verification.md)　·　[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40)　·　[Samples](../Samples/README.md)
+[API coverage and verification](Verification.md)　·　[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40)　·　[Demo](../Demo/README.md)

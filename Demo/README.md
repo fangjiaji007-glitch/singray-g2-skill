@@ -1,6 +1,6 @@
 **English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-# Samples · Small apps to adapt
+# Demo · Small apps to adapt
 
 Start with a working idea and change it. For isolated sensor or API checks, use [SDK Sample](../SDK%20Sample/README.md).
 

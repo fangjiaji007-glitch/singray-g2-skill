@@ -1,6 +1,6 @@
 [English](README.md) · **日本語** · [简体中文](README.zh-CN.md)
 
-# Samples · 目的に合わせて変えられるアプリ
+# Demo · 目的に合わせて変えられるアプリ
 
 ここでは小さなアプリを再現し、自分の用途に合わせて変更できます。個別の機能を確認する場合は [SDK Sample](../SDK%20Sample/README.ja.md) を開きます。
 

@@ -22,4 +22,4 @@
 
 此示例复用本仓库的教学源码。调试包共用 `com.singray.starter.fireworks`。SDK 会声明相机、麦克风、位置等权限，单做编译不会向设备安装应用。要上机时先确认目标、签名、权限和原有数据。不得自动卸载。
 
-[Samples](../README.zh-CN.md) · [G2 First Run](../../README.zh-CN.md) · [Lite v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.1-lite)
+[Demo](../README.zh-CN.md) · [G2 First Run](../../README.zh-CN.md) · [Lite v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.1-lite)

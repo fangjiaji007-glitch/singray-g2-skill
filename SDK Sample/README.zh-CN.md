@@ -50,4 +50,4 @@
 
 连续测试时请把当前目录的 GitHub 链接或本地路径一并交给助手。单项测试只需复制提示词。
 
-[接口分层与验证记录](Verification.zh-CN.md)　·　[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40)　·　[Samples](../Samples/README.zh-CN.md)
+[接口分层与验证记录](Verification.zh-CN.md)　·　[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40)　·　[Demo](../Demo/README.zh-CN.md)

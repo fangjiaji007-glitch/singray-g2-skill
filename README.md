@@ -41,9 +41,9 @@ Use Codex or Claude Code to set up your SiNGRAY G2, check a sensor or build a Un
       <td><a href="SDK%20Sample/en/02-motion.md#test-18-1">Test the IMU</a></td>
     </tr>
     <tr>
-      <td><a href="Samples/README.md"><strong>Samples</strong></a></td>
+      <td><a href="Demo/README.md"><strong>Demo</strong></a></td>
       <td>Customize a Unity app</td>
-      <td><a href="Samples/Fireworks/README.md">Fireworks</a></td>
+      <td><a href="Demo/Fireworks/README.md">Fireworks</a></td>
     </tr>
   </tbody>
 </table>
@@ -57,7 +57,7 @@ singray-g2-skill/
 │   ├── README*.md                # Find tests by feature
 │   ├── en/, ja/, zh/             # 9 topics per language, including motion, camera and depth
 │   └── Verification*.md          # Offline review of prompts and source code
-├── Samples/                      # App walkthroughs
+├── Demo/                         # App walkthroughs
 │   ├── README*.md                # Example index
 │   └── Fireworks/                # Build the fireworks demo and change text, colors and duration
 ├── skills/                       # Skills for Codex and Claude Code

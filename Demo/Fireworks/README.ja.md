@@ -21,4 +21,4 @@ G2 First Run で標準の花火をソースからビルドし、7 項目を照�
 
 付属の学習用ソースを利用します。デバッグ版のパッケージ名は共通で `com.singray.starter.fireworks` です。SDK はカメラ、マイク、位置情報などの権限を宣言します。ビルドだけではインストールされません。端末、署名、権限、既存データを確認し、既存のアプリを自動削除しないでください。
 
-[Samples](../README.ja.md) · [G2 First Run](../../README.ja.md) · [Lite v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.1-lite)
+[Demo](../README.ja.md) · [G2 First Run](../../README.ja.md) · [Lite v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.1-lite)
