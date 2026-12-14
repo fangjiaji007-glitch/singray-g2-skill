@@ -6,10 +6,12 @@
 
 <table align="center">
   <tr>
-    <th width="430"><a href="https://hms-g2-launch-partner-packagepack.pages.dev/#launch100">了解 G2 Launch 100 ↗</a></th>
-    <th width="430"><a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">获取 G2 Native SDK ↗</a></th>
+    <th width="270"><a href="https://www.youtube.com/watch?v=xsqhoHyesOI">▶ 观看 G2 产品介绍</a></th>
+    <th width="295"><a href="https://hms-g2-launch-partner-packagepack.pages.dev/#launch100">了解 G2 Launch 100 ↗</a></th>
+    <th width="295"><a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">获取 G2 Native SDK ↗</a></th>
   </tr>
   <tr>
+    <td align="center"><a href="https://www.youtube.com/watch?v=xsqhoHyesOI"><img src="https://i.ytimg.com/vi/xsqhoHyesOI/maxresdefault.jpg" width="250" alt="SiNGRAY G2 官方视频（英文）"></a><br><sub>SiNGRAY G2 官方视频（英文） · YouTube</sub></td>
     <td>查看面向首批 100 家企业的 G2 预订计划、会员权益和参与流程（英文／日文）。</td>
     <td>下载 Android 原生库，查看 Unity 接入指南、传感器接口和示例场景。</td>
   </tr>
