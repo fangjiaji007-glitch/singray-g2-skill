@@ -21,6 +21,10 @@
 
 Codex や Claude Code に日本語で依頼して、SiNGRAY G2 の初期設定やセンサーの動作確認、Unity アプリの作成を進められます。グラスが届く前でも、Windows PC で最初の APK をビルドできます。
 
+> **[このプロジェクトの使い方 ↗](how-to-use.html)**
+>
+> 初めての方はリンク先の右上にある **Download raw file**（ダウンロードアイコン）で保存し、HTML をダブルクリックしてください。日本語・中国語・英語で、スキルの導入から最初のアプリの確認まで案内します。
+
 <table>
   <thead>
     <tr>
@@ -53,6 +57,7 @@ Codex や Claude Code に日本語で依頼して、SiNGRAY G2 の初期設定�
 ```text
 singray-g2-skill/
 ├── README*.md                    # 3 言語のトップページ
+├── how-to-use.html               # 3 言語の入門ガイド（保存して開く）
 ├── SDK Sample/                   # SDK テスト用プロンプト 100 件
 │   ├── README*.md                # 機能別のテスト一覧
 │   ├── en/, ja/, zh/             # 各言語 9 分野の手順（IMU、カメラ、深度など）

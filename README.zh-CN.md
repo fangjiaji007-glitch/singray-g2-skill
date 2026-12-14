@@ -21,6 +21,10 @@
 
 用中文告诉 Codex 或 Claude Code 你想做什么。它可以带你连接 SiNGRAY G2、检查传感器，或用 Unity 编译应用。眼镜还没到手，也能先在电脑上生成第一个 Android APK。
 
+> **[如何使用本项目 ↗](how-to-use.html)**
+>
+> 第一次使用？打开链接，点击右上角的 **Download raw file**（下载图标），保存后双击 HTML 文件。可切换中、日、英三语，按步骤从安装 Skill 到验证第一个应用。
+
 <table>
   <thead>
     <tr>
@@ -53,6 +57,7 @@
 ```text
 singray-g2-skill/
 ├── README*.md                    # 三语首页
+├── how-to-use.html               # 三语新手指南（下载后打开）
 ├── SDK Sample/                   # 100 条 SDK 测试提示词
 │   ├── README*.md                # 按功能查找测试
 │   ├── en/, ja/, zh/             # 每种语言各有 9 个主题文件，如 IMU、相机、深度

@@ -21,6 +21,10 @@
 
 Use Codex or Claude Code to set up your SiNGRAY G2, check a sensor or build a Unity app from a plain-language request. You can build your first Android APK before the glasses arrive.
 
+> **[How to use this project ↗](how-to-use.html)**
+>
+> New here? Open the guide link, select **Download raw file** (the download icon at the top right), then double-click the saved HTML file. Follow the steps in English, Chinese or Japanese from installing the skill to verifying your first app.
+
 <table>
   <thead>
     <tr>
@@ -53,6 +57,7 @@ Use Codex or Claude Code to set up your SiNGRAY G2, check a sensor or build a Un
 ```text
 singray-g2-skill/
 ├── README*.md                    # Home pages in three languages
+├── how-to-use.html               # Beginner guide in three languages
 ├── SDK Sample/                   # 100 SDK test prompts
 │   ├── README*.md                # Find tests by feature
 │   ├── en/, ja/, zh/             # 9 topics per language, including motion, camera and depth
