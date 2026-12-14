@@ -2,7 +2,7 @@
 
 # Two-color fireworks
 
-Use G2 First Run v0.4.0 locally on Windows with Unity 2022.3.62f3 and public SDK 4.2.0.2. Build the baseline, then vary one setting. Use 1–32 printable ASCII characters and 5–300 seconds including a final 1.6-second fade.
+Use G2 First Run v0.4.1 locally on Windows with Unity 2022.3.62f3 and public SDK 4.2.0.2. Build the baseline, then vary one setting. Use 1–32 printable ASCII characters and 5–300 seconds including a final 1.6-second fade.
 
 ```text
 Use G2 First Run to build the default fireworks from source and complete all seven checks.
@@ -22,4 +22,4 @@ Codex produced separate baseline and custom APKs for all three configurations. T
 
 The teaching source ships with this skill. Debug builds share `com.singray.starter.fireworks`. The SDK declares camera, microphone and location permissions among others. Build-only requests do not install an app. Before deploying confirm the target, signature, permissions and data. Do not automatically uninstall an existing app.
 
-[Samples](../README.md) · [G2 First Run](../../README.md) · [Lite v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.0-lite)
+[Samples](../README.md) · [G2 First Run](../../README.md) · [Lite v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.1-lite)

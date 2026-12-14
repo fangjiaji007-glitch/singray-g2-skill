@@ -22,7 +22,7 @@ Use Codex or Claude Code to set up your SiNGRAY G2, check a sensor or build a Un
     <tr>
       <td><a href="skills/g2-first-run-en/SKILL.md"><strong>G2 Skill</strong></a></td>
       <td>Set up your PC and pair your G2</td>
-      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-en-Lite.zip"><strong>Download ZIP</strong></a></td>
+      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/G2-First-Run-0.4.1-en-Lite.zip"><strong>Download ZIP</strong></a></td>
     </tr>
     <tr>
       <td><a href="SDK%20Sample/README.md"><strong>SDK Sample</strong></a></td>
@@ -64,9 +64,9 @@ singray-g2-skill/
 
 ## Quick start
 
-Use **Windows x64** and **Python 3.8+**. The [English Lite ZIP v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-en-Lite.zip) contains the skill, Fireworks source and reference checks. Build the APK locally with Git, Git LFS and a licensed Unity Editor.
+Use **Windows x64** and **Python 3.8+**. The [English Lite ZIP v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/G2-First-Run-0.4.1-en-Lite.zip) contains the skill, Fireworks source and reference checks. Build the APK locally with Git, Git LFS and a licensed Unity Editor.
 
-1. Compare the ZIP digest with [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/SHA256SUMS.txt), then extract the entire archive.
+1. Compare the ZIP digest with [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/SHA256SUMS.txt), then extract the entire archive.
 2. Double-click `Install-Codex.cmd` or `Install-Claude-Code.cmd`. This installs the skill for the current user.
 3. Start a new local session. Select `$g2-first-run-en` in Codex or `/g2-first-run-en` in Claude Code and paste the request below.
 
@@ -88,7 +88,7 @@ Do not connect the glasses yet.
 From the download folder, run the following command in PowerShell. Match its SHA-256 to the line for your language.
 
 ```powershell
-Get-FileHash .\G2-First-Run-0.4.0-en-Lite.zip -Algorithm SHA256
+Get-FileHash .\G2-First-Run-0.4.1-en-Lite.zip -Algorithm SHA256
 ```
 
 Download the ZIP without signing in to GitHub or registering with HMS. The installer copies one language edition and leaves existing installations with different content untouched. Back up the old copy outside the skill directory before upgrading.
@@ -154,7 +154,7 @@ Once the glasses are ready, open the [pairing guide](skills/g2-first-run-en/refe
 
 [Physical keys](SDK%20Sample/en/02-motion.md#test-38-1) · [RGB preview](SDK%20Sample/en/03-camera.md#test-x18) · [Tabletop detection](SDK%20Sample/en/05-space.md#test-x10) · [AprilTag placement](SDK%20Sample/en/06-tags.md#test-30-1)
 
-The SDK Sample catalog contains [82 bundled checks](skills/g2-first-run-en/references/probes.md) and 18 additions. Open [SDK Sample](SDK%20Sample/README.md) separately when using the v0.4.0 ZIP. The [verification record](SDK%20Sample/Verification.md) covers offline prompt and source checks. Device performance needs separate testing.
+The SDK Sample catalog contains [82 bundled checks](skills/g2-first-run-en/references/probes.md) and 18 additions. Open [SDK Sample](SDK%20Sample/README.md) separately when using the v0.4.1 ZIP. The [verification record](SDK%20Sample/Verification.md) covers offline prompt and source checks. Device performance needs separate testing.
 
 > **Before installing an APK**
 > The SDK declares camera, microphone and location permissions. Debug builds share `com.singray.starter.fireworks`. Confirm the target, signing certificate, permissions and existing data before deployment. Never uninstall automatically.

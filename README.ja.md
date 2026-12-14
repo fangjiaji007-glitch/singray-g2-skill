@@ -22,7 +22,7 @@ Codex や Claude Code に日本語で依頼して、SiNGRAY G2 の初期設定�
     <tr>
       <td><a href="skills/g2-first-run-ja/SKILL.md"><strong>G2 Skill</strong></a></td>
       <td>Windows の環境を整えて G2 を接続</td>
-      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-ja-Lite.zip"><strong>Full ZIP</strong></a></td>
+      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/G2-First-Run-0.4.1-ja-Lite.zip"><strong>Lite ZIP</strong></a></td>
     </tr>
     <tr>
       <td><a href="SDK%20Sample/README.ja.md"><strong>SDK Sample</strong></a></td>
@@ -64,9 +64,9 @@ singray-g2-skill/
 
 ## クイックスタート
 
-**Windows x64** と **Python 3.8 以上**を用意してください。[日本語の Lite 版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-ja-Lite.zip) にはスキル、花火サンプルのソース、検証用データが含まれます。APK のビルドには Git、Git LFS、ライセンス認証済みの Unity が必要です。
+**Windows x64** と **Python 3.8 以上**を用意してください。[日本語の Lite 版 v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/G2-First-Run-0.4.1-ja-Lite.zip) にはスキル、花火サンプルのソース、検証用データが含まれます。APK のビルドには Git、Git LFS、ライセンス認証済みの Unity が必要です。
 
-1. [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/SHA256SUMS.txt) と ZIP のハッシュ値を照合し、ZIP をすべて展開します。
+1. [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/SHA256SUMS.txt) と ZIP のハッシュ値を照合し、ZIP をすべて展開します。
 2. お使いのエージェントに合わせて `Install-Codex.cmd` または `Install-Claude-Code.cmd` をダブルクリックします。現在のユーザーにスキルが追加されます。
 3. PC で新しい会話を開き、Codex では `$g2-first-run-ja`、Claude Code では `/g2-first-run-ja` を指定して、次の依頼文を貼り付けます。
 
@@ -86,7 +86,7 @@ singray-g2-skill/
 ダウンロード先で次の PowerShell コマンドを実行します。SHA-256 を日本語版のファイル名に対応する値と照合してください。
 
 ```powershell
-Get-FileHash .\G2-First-Run-0.4.0-ja-Lite.zip -Algorithm SHA256
+Get-FileHash .\G2-First-Run-0.4.1-ja-Lite.zip -Algorithm SHA256
 ```
 
 GitHub へのログインや HMS のアカウント登録は不要です。インストーラーは選んだ言語だけを導入し、内容が異なる同名フォルダーは残します。更新前にスキルの保存先以外へバックアップしてください。
@@ -152,7 +152,7 @@ npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-firs
 
 [物理キー](SDK%20Sample/ja/02-motion.md#test-38-1) · [RGB 映像](SDK%20Sample/ja/03-camera.md#test-x18) · [机の平面検出](SDK%20Sample/ja/05-space.md#test-x10) · [タグへの配置](SDK%20Sample/ja/06-tags.md#test-30-1)
 
-[スキル付属の 82 件](skills/g2-first-run-ja/references/probes.md) と追加の 18 件を合わせ、100 件のテストを用意しています。v0.4.0 ZIP を利用する場合は [SDK Sample](SDK%20Sample/README.ja.md) を別途開いてください。[検証記録](SDK%20Sample/Verification.ja.md) はプロンプトとソースのオフライン確認です。実機の性能は別途測定してください。
+[スキル付属の 82 件](skills/g2-first-run-ja/references/probes.md) と追加の 18 件を合わせ、100 件のテストを用意しています。v0.4.1 ZIP を利用する場合は [SDK Sample](SDK%20Sample/README.ja.md) を別途開いてください。[検証記録](SDK%20Sample/Verification.ja.md) はプロンプトとソースのオフライン確認です。実機の性能は別途測定してください。
 
 > **APK をインストールする前に**
 > SDK はカメラ、マイク、位置情報などの権限を宣言します。デバッグ版のパッケージ名は共通で `com.singray.starter.fireworks` です。対象、署名、権限、既存データを確認し、既存アプリを自動削除しないでください。

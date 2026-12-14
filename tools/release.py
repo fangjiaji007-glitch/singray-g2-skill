@@ -1,4 +1,4 @@
-"""Synchronize the supported editions and build deterministic Full release assets."""
+"""Synchronize editions and build Lite or Full release assets."""
 import argparse
 import hashlib
 import json
@@ -119,6 +119,28 @@ def entry(name, binary=False):
     return x
 
 
+def lite(lang, files, output):
+    if set(files) != set(ITEMS) | {"files.json"} or json.loads(files[REF])["referenceApkIncluded"]:
+        raise ValueError("Expected the source-only skill file list")
+    prefix = NAME + lang + "/"
+    output.mkdir(parents=True, exist_ok=True)
+    target = output / ("G2-First-Run-" + VERSION + "-" + lang + "-Lite.zip")
+    with tempfile.TemporaryDirectory(dir=output) as tmp:
+        zpath = Path(tmp) / target.name
+        with zipfile.ZipFile(zpath, "w") as archive:
+            for name, data in sorted(files.items()):
+                archive.writestr(entry(prefix + name), data)
+        with zipfile.ZipFile(zpath) as archive:
+            if len(archive.namelist()) != len(files) or any(
+                    archive.read(prefix + name) != data for name, data in files.items()):
+                raise ValueError("ZIP content mismatch")
+        if target.exists() and file_sha(target) != file_sha(zpath):
+            raise FileExistsError("Use a new output directory for a revised release")
+        if not target.exists():
+            os.replace(zpath, target)
+    return target
+
+
 def full(lang, files, apk, output):
     data = files.copy()
     pin = json.loads(data[REF])
@@ -158,17 +180,19 @@ if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--sync",action="store_true",help="Copy common code from the zh edition, update manifests")
     cli.add_argument("--lang",choices=LANGS)
-    cli.add_argument("--apk",type=Path)
+    mode=cli.add_mutually_exclusive_group()
+    mode.add_argument("--lite",action="store_true",help="Package the public source-only editions")
+    mode.add_argument("--apk",type=Path)
     cli.add_argument("--out",type=Path)
     args=cli.parse_args()
-    if bool(args.apk)!=bool(args.out):
-        cli.error("Use both --apk and --out or neither")
+    if bool(args.lite or args.apk)!=bool(args.out):
+        cli.error("For a release, use --out with either --lite or --apk")
     lines=[]
     for lang in ([args.lang] if args.lang else LANGS):
         contents=distribution(lang,args.sync)
         print(lang,len(contents),"files validated")
-        if args.apk:
-            item=full(lang,contents,args.apk,args.out)
+        if args.out:
+            item=lite(lang,contents,args.out) if args.lite else full(lang,contents,args.apk,args.out)
             lines.append(file_sha(item)+"  "+item.name)
             print(lines[-1])
     if lines and not args.lang:

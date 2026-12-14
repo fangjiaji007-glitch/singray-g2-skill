@@ -2,7 +2,7 @@
 name: g2-first-run-en
 description: Guide SiNGRAY G2 users from unboxing and Wi-Fi pairing to a running demo, reproducible Unity Android builds and measured SDK experiments. Use for HMS G2 setup, headset connections, sample builds, HoloLens migration trials, sensor tests and first-time use of G2 apps.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # SiNGRAY G2 first-run guide

@@ -22,7 +22,7 @@
     <tr>
       <td><a href="skills/g2-first-run-zh/SKILL.md"><strong>G2 Skill</strong></a></td>
       <td>配置 Windows 开发环境，连接眼镜</td>
-      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-zh-Lite.zip"><strong>下载 ZIP</strong></a></td>
+      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/G2-First-Run-0.4.1-zh-Lite.zip"><strong>下载 ZIP</strong></a></td>
     </tr>
     <tr>
       <td><a href="SDK%20Sample/README.zh-CN.md"><strong>SDK Sample</strong></a></td>
@@ -64,9 +64,9 @@ singray-g2-skill/
 
 ## 快速开始
 
-在 **Windows x64** 上准备好 **Python 3.8 或更高版本**。[中文轻量版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/G2-First-Run-0.4.0-zh-Lite.zip) 包含 Skill、烟花样例源码和构建校验基准。在本机编译 APK 还需要 Git、Git LFS 和已激活的 Unity。
+在 **Windows x64** 上准备好 **Python 3.8 或更高版本**。[中文轻量版 v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/G2-First-Run-0.4.1-zh-Lite.zip) 包含 Skill、烟花样例源码和构建校验基准。在本机编译 APK 还需要 Git、Git LFS 和已激活的 Unity。
 
-1. 对照 [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0-lite/SHA256SUMS.txt) 核对 ZIP 的校验值，然后完整解压。
+1. 对照 [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.1-lite/SHA256SUMS.txt) 核对 ZIP 的校验值，然后完整解压。
 2. 按使用的助手双击 `Install-Codex.cmd` 或 `Install-Claude-Code.cmd`，安装到当前用户的技能目录。
 3. 在本机打开新会话。Codex 选 `$g2-first-run-zh`，Claude Code 选 `/g2-first-run-zh`，再粘贴下面的请求。
 
@@ -85,7 +85,7 @@ singray-g2-skill/
 在下载目录打开 PowerShell，执行以下命令，核对清单中同名文件的 SHA-256。
 
 ```powershell
-Get-FileHash .\G2-First-Run-0.4.0-zh-Lite.zip -Algorithm SHA256
+Get-FileHash .\G2-First-Run-0.4.1-zh-Lite.zip -Algorithm SHA256
 ```
 
 下载 ZIP 无需登录 GitHub 或注册 HMS 账号。安装器只复制所选语言，发现内容不同的同名目录会保留原文件。升级前先把旧版备份到技能目录外。
@@ -151,7 +151,7 @@ npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-firs
 
 [实体按键](SDK%20Sample/zh/02-motion.md#test-38-1) · [彩色相机](SDK%20Sample/zh/03-camera.md#test-x18) · [桌面平面检测](SDK%20Sample/zh/05-space.md#test-x10) · [标签定位](SDK%20Sample/zh/06-tags.md#test-30-1)
 
-完整目录包含 [Skill 内置的 82 项检查](skills/g2-first-run-zh/references/probes.md)及 18 项扩展测试。使用 v0.4.0 ZIP 时，请单独打开 [SDK Sample](SDK%20Sample/README.zh-CN.md) 获取完整目录。[验证记录](SDK%20Sample/Verification.zh-CN.md)涵盖提示词和源码核对，设备性能需另做实测。
+完整目录包含 [Skill 内置的 82 项检查](skills/g2-first-run-zh/references/probes.md)及 18 项扩展测试。使用 v0.4.1 ZIP 时，请单独打开 [SDK Sample](SDK%20Sample/README.zh-CN.md) 获取完整目录。[验证记录](SDK%20Sample/Verification.zh-CN.md)涵盖提示词和源码核对，设备性能需另做实测。
 
 > **安装前检查**
 > SDK 声明相机、麦克风、位置等权限。调试包共用 `com.singray.starter.fireworks`。部署前确认设备、签名、权限及原有数据，不要自动卸载已有应用。

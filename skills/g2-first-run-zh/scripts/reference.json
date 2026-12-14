@@ -70,7 +70,7 @@
     "android.permission.WRITE_SECURE_SETTINGS"
   ],
   "androidDebugSigner": true,
-  "version": "0.4.0",
+  "version": "0.4.1",
   "sdk": "11cbcce4405872be2e48a6ee26ab88ba3765ba40",
   "sourceHashes": {
     "Assets/Editor/G2PilotBuild.cs": "0df17dad3da8b91c69c9a0377531c2ac1d76a43cc611a11310e57879aeeb1a89",

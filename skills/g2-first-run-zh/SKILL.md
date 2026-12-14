@@ -2,7 +2,7 @@
 name: g2-first-run-zh
 description: 用中文指导 SiNGRAY G2 开箱、无线连接、样例演示、Unity 环境验收、烟花改版和 SDK 性能实测。适用于新客户、HoloLens 迁移试用和 Android APK 编译。
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # SiNGRAY G2 首次使用教练

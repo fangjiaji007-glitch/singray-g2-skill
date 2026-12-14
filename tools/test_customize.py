@@ -22,7 +22,7 @@ class VariantTests(unittest.TestCase):
         self.addCleanup(stack.close)
         self.work = Path(stack.enter_context(tempfile.TemporaryDirectory())).resolve()
         self.config = c.parameters('HELLO G2', 8, '#61deff, #FFBA32')
-        self.app = dict(c.kit.recipe("fireworks"), version="0.4.0")
+        self.app = c.kit.recipe("fireworks")
         self.project = self.work / "check-01/fireworks"
         self.source = self.project / c.SOURCE
         self.scene = self.project / self.app["scene"]

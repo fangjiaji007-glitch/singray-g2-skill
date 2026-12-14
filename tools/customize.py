@@ -132,7 +132,7 @@ def baseline(work, path, app, editor_override):
             "Run qualify fireworks successfully before modifying the sample.")
     pinned = q.load_reference(app)
     staged = q.read_json(project / "G2-starter.json")
-    require(staged["version"] == default["kit"] == env["kit"] and env["kit"] in ("0.3.1", app["version"])
+    require(staged["version"] == default["kit"] == env["kit"] and env["kit"] in ("0.3.1", "0.4.0", app["version"])
             and dict(staged, version=app["version"]) == app and env["sdk"] == default["sdk"] == app["sdk"]
             and env["reference"]["sha256"] == pinned["sha256"] and env["editor"] == sdk.LOCK["editor"],
             "The qualified project and this kit do not share the same build inputs.")

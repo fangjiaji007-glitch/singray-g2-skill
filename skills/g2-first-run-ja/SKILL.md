@@ -2,7 +2,7 @@
 name: g2-first-run-ja
 description: SiNGRAY G2（HMS G2）の開梱、初期設定、Wi-Fi ペアリング、デモ実行、Unity での Android アプリのビルド、SDK の機能と性能の実測を日本語で支援します。HoloLens からの移行検討、花火サンプルの変更や再ビルド、センサーの動作確認にも使います。
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # SiNGRAY G2 を初めて使う方のサポート

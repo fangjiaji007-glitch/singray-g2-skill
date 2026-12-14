@@ -17,10 +17,23 @@
 
 共通のスクリプトとサンプルは中国語版のディレクトリで、変更版のビルド処理は `tools/customize.py` で管理します。各言語の入口、5 つの資料、言語設定を個別に更新してください。サンプルやバージョン固定情報を変更したら比較用 APK を再ビルドし、検証し直します。次のコマンドはリポジトリのルートで実行します。最後のコマンドには検証済みの APK が必要です。言語ごとに作業先を分けて標準版と変更版を検証し、実機確認は別途行います。配布先を確認し、ZIP とチェックサムを GitHub Releases に登録します。社内コード、鍵、APK、利用者のログは Git に含めません。
 
+## Public Lite ZIPs · 公開用 Lite 版 · 公开轻量包
+
+Use `--lite` for the public downloads. Publish only the three Lite ZIPs and `SHA256SUMS.txt` from a fresh output folder.
+
+一般公開用には `--lite` を指定し、新しい出力先の Lite 版 ZIP 3 個と `SHA256SUMS.txt` だけを配布します。
+
+公开版本使用 `--lite`，从新建的输出目录中仅发布三份轻量版 ZIP 和 `SHA256SUMS.txt`。
+
 ```powershell
 py -3 -B tools/release.py --sync
 py -3 -B tools/release.py
-py -3 -B tools/test_customize.py
-py -3 -B tools/test_install.py
-py -3 -B tools/release.py --apk "D:\Approved\G2StarterFireworks.apk" --out "D:\Release\v0.4.0"
+py -3 -B -m unittest discover -s tools -p "test_*.py"
+py -3 -B tools/release.py --lite --out "D:\Release\v0.4.1-lite"
+```
+
+## Full ZIPs for approved tests · 承認済みテスト用 Full 版 · 已获准测试的完整版
+
+```powershell
+py -3 -B tools/release.py --apk "D:\Approved\G2StarterFireworks.apk" --out "D:\Release\v0.4.1-full"
 ```

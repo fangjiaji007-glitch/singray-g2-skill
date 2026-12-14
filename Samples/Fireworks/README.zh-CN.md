@@ -2,7 +2,7 @@
 
 # 双色烟花
 
-在 Windows 本地会话中使用 G2 First Run v0.4.0，Unity 2022.3.62f3 和公开 SDK 4.2.0.2。先让助手完成默认版，再改一个参数。标题限 1–32 个可打印 ASCII 字符，时长 5–300 秒，包含最后 1.6 秒的淡出。
+在 Windows 本地会话中使用 G2 First Run v0.4.1，Unity 2022.3.62f3 和公开 SDK 4.2.0.2。先让助手完成默认版，再改一个参数。标题限 1–32 个可打印 ASCII 字符，时长 5–300 秒，包含最后 1.6 秒的淡出。
 
 ```text
 第一次使用 G2。
@@ -22,4 +22,4 @@
 
 此示例复用本仓库的教学源码。调试包共用 `com.singray.starter.fireworks`。SDK 会声明相机、麦克风、位置等权限，单做编译不会向设备安装应用。要上机时先确认目标、签名、权限和原有数据。不得自动卸载。
 
-[Samples](../README.zh-CN.md) · [G2 First Run](../../README.zh-CN.md) · [Lite v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.0-lite)
+[Samples](../README.zh-CN.md) · [G2 First Run](../../README.zh-CN.md) · [Lite v0.4.1](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/tag/v0.4.1-lite)

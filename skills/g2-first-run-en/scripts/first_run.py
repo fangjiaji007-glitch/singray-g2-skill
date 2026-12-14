@@ -24,16 +24,19 @@ PROBES = {"imu": "G2Imu", "rgb": "G2Rgb"}
 def find_adb(explicit, editor):
     if explicit:
         return shutil.which(explicit)
+    # Python 3.8 on Windows does not append PATHEXT for paths with directories.
+    executable = "adb.exe" if sys.platform == "win32" else "adb"
     candidates = [os.environ.get("ADB_PATH"), shutil.which("adb")]
     for var in ("ANDROID_HOME", "ANDROID_SDK_ROOT"):
         if os.environ.get(var):
-            candidates.append(str(Path(os.environ[var]) / "platform-tools/adb"))
+            candidates.append(str(Path(os.environ[var]) / "platform-tools" / executable))
     if os.environ.get("LOCALAPPDATA"):
-        candidates.append(str(Path(os.environ["LOCALAPPDATA"]) / "Android/Sdk/platform-tools/adb"))
-    candidates.append(str(editor.parent / "Data/PlaybackEngines/AndroidPlayer/SDK/platform-tools/adb"))
+        candidates.append(str(Path(os.environ["LOCALAPPDATA"]) / "Android/Sdk/platform-tools" / executable))
+    candidates.append(str(editor.parent / "Data/PlaybackEngines/AndroidPlayer/SDK/platform-tools" / executable))
     for path in candidates:
-        if path and shutil.which(path):
-            return shutil.which(path)
+        resolved = shutil.which(path) if path else None
+        if resolved:
+            return resolved
     return None
 
 
@@ -86,7 +89,8 @@ def stage(source, work, app):
         old = json.loads(receipt.read_text("utf-8")) if receipt.is_file() else {}
         # The setup helpers changed. Projects remain reusable only when
         # every build input, including all injected source hashes, still agrees.
-        if app["version"] == "0.4.0" and isinstance(old, dict) and old.get("version") in {"0.2.1", "0.2.2", "0.2.3", "0.3.0","0.3.1"}:
+        compatible = {"0.2.1", "0.2.2", "0.2.3", "0.3.0", "0.3.1", "0.4.0"}
+        if app["version"] == "0.4.1" and isinstance(old, dict) and old.get("version") in compatible:
             old["version"] = app["version"]
         if old != app:
             raise ValueError("Unrecognized or different project. Select another work folder.")
