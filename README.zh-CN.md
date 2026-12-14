@@ -2,7 +2,7 @@
 
 <h2 align="center"><a href="START-HERE.zh-CN.md">把这个链接发给 AI，开始做你的第一个 G2 应用</a></h2>
 
-**不用先读文档。这个项目就是写给 AI 编程助手的。把下面这段话发给你常用的 Codex、Gemini、Claude 或其他 AI 助手，让它带你配好环境、做出第一个 Demo。接下来，想做什么，用自己的话告诉它就好。**
+**[不用先读文档。这个项目就是写给 AI 编程助手的。把下面这段话发给你常用的 Codex、Gemini、Claude 或其他 AI 助手，让它带你配好环境、做出第一个 Demo。接下来，想做什么，用自己的话告诉它就好。](START-HERE.zh-CN.md)**
 
 ```text
 https://github.com/fangjiaji007-glitch/singray-g2-skill

@@ -2,7 +2,7 @@
 
 <h2 align="center"><a href="START-HERE.md">Send this link to your AI agent and build your first G2 app</a></h2>
 
-**You can skip the docs for now. We wrote this project for AI coding agents. Send the message below to Codex, Gemini, Claude or your preferred agent. It can guide you through setup and your first demo. Then describe what you want to make next in your own words.**
+**[You can skip the docs for now. We wrote this project for AI coding agents. Send the message below to Codex, Gemini, Claude or your preferred agent. It can guide you through setup and your first demo. Then describe what you want to make next in your own words.](START-HERE.md)**
 
 ```text
 https://github.com/fangjiaji007-glitch/singray-g2-skill
