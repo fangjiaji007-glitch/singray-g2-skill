@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/08-media.md) · [English](../en/08-media.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/08-media.md) · [日本語](../ja/08-media.md) · **简体中文**
 
 # 合成、录制、推流与声音
 
@@ -154,4 +154,4 @@ IsStreeaming 是源码原拼写，仅表示应用侧状态。
 
 **有条件**　先核对条件　`StartAVW / StartASR → StopAVW / StopASR`　[XvSpeechVoiceDemo.cs L83](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/SpeechVoice/Scripts/XvSpeechVoiceDemo.cs#L83)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/08-media.md) · [English](../en/08-media.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/08-media.md) · [日本語](../ja/08-media.md) · **简体中文**

@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/09-system.md) · [English](../en/09-system.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/09-system.md) · [日本語](../ja/09-system.md) · **简体中文**
 
 # 系统、连接与构建
 
@@ -169,4 +169,4 @@ Hub 需显式选 SDKSamples.unity，再核 14 个模块 ID 与对应预制体。
 
 **工具链**　调用线索　`G2 First Run → qualify fireworks → BuildPipeline.BuildPlayer`　[first_run.py L236](../../skills/g2-first-run-zh/scripts/first_run.py#L236)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/09-system.md) · [English](../en/09-system.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/09-system.md) · [日本語](../ja/09-system.md) · **简体中文**

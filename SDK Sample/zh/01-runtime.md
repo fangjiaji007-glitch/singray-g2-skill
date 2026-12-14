@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/01-runtime.md) · [English](../en/01-runtime.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/01-runtime.md) · [日本語](../ja/01-runtime.md) · **简体中文**
 
 # 启动、模式与双眼追踪
 
@@ -181,4 +181,4 @@ XvDeviceManager.init 会停流，不要调用它初始化。
 
 **底层入口**　底层定位，先核对契约　`API.xslam_get_pose_confidence`　[API.cs L358](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Sdk/Xslam/Scripts/API.cs#L358)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/01-runtime.md) · [English](../en/01-runtime.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/01-runtime.md) · [日本語](../ja/01-runtime.md) · **简体中文**

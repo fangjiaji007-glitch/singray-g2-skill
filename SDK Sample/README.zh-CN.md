@@ -1,4 +1,4 @@
-**简体中文** · [日本語](README.ja.md) · [English](README.md)
+[English](README.md) · [日本語](README.ja.md) · **简体中文**
 
 # SDK Sample · 用一句话验证一项 G2 功能
 

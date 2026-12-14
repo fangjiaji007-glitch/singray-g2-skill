@@ -1,4 +1,4 @@
-[全項目](../README.ja.md)　·　[中文](../zh/04-depth.md) · [English](../en/04-depth.md)
+[全項目](../README.ja.md)　·　[English](../en/04-depth.md) · **日本語** · [简体中文](../zh/04-depth.md)
 
 # 深度・点群・RGBD・校正
 
@@ -204,4 +204,4 @@ G2 First Run で 20.2「RGB と深度の最近傍ペアの有無」だけを確�
 
 **入口なし**　この版で欠ける入口　`RgbdCapturePanel · RGB ↔ depth Δt`　[関連実装のみ · API.cs L355](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Sdk/Xslam/Scripts/API.cs#L355)
 
-[全項目](../README.ja.md)　·　[中文](../zh/04-depth.md) · [English](../en/04-depth.md)
+[全項目](../README.ja.md)　·　[English](../en/04-depth.md) · **日本語** · [简体中文](../zh/04-depth.md)

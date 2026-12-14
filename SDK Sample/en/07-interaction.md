@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/07-interaction.md) · [日本語](../ja/07-interaction.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/07-interaction.md) · [简体中文](../zh/07-interaction.md)
 
 # Hands, gaze, keyboards and eye tracking
 
@@ -226,4 +226,4 @@ No device writes.
 
 **Conditional**　Check availability first　`GazeCalibrationEnter / GazeCalibrationCollect / CalibrationComplete`　[XvEyeTrackingManager.cs L415](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Foundation/EyeTracking/Scripts/XvEyeTrackingManager.cs#L415)
 
-[All checks](../README.md)　·　[中文](../zh/07-interaction.md) · [日本語](../ja/07-interaction.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/07-interaction.md) · [简体中文](../zh/07-interaction.md)

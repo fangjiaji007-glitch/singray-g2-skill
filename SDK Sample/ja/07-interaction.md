@@ -1,4 +1,4 @@
-[全項目](../README.ja.md)　·　[中文](../zh/07-interaction.md) · [English](../en/07-interaction.md)
+[全項目](../README.ja.md)　·　[English](../en/07-interaction.md) · **日本語** · [简体中文](../zh/07-interaction.md)
 
 # 手・視線・キーボード・眼球追跡
 
@@ -192,4 +192,4 @@ G2 First Run で X13「視線校正の事前確認」だけを確認。
 
 **条件付き**　先に対応条件を確認　`GazeCalibrationEnter / GazeCalibrationCollect / CalibrationComplete`　[XvEyeTrackingManager.cs L415](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Foundation/EyeTracking/Scripts/XvEyeTrackingManager.cs#L415)
 
-[全項目](../README.ja.md)　·　[中文](../zh/07-interaction.md) · [English](../en/07-interaction.md)
+[全項目](../README.ja.md)　·　[English](../en/07-interaction.md) · **日本語** · [简体中文](../zh/07-interaction.md)

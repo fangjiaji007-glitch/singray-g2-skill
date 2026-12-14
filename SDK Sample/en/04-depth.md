@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/04-depth.md) · [日本語](../ja/04-depth.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/04-depth.md) · [简体中文](../zh/04-depth.md)
 
 # Depth, clouds, RGBD and calibration
 
@@ -236,4 +236,4 @@ No device writes.
 
 **Missing entry**　Missing managed workflow　`RgbdCapturePanel · RGB ↔ depth Δt`　[Related source only · API.cs L355](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Sdk/Xslam/Scripts/API.cs#L355)
 
-[All checks](../README.md)　·　[中文](../zh/04-depth.md) · [日本語](../ja/04-depth.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/04-depth.md) · [简体中文](../zh/04-depth.md)

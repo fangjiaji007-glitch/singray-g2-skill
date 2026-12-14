@@ -1,4 +1,4 @@
-[全項目](../README.ja.md)　·　[中文](../zh/03-camera.md) · [English](../en/03-camera.md)
+[全項目](../README.ja.md)　·　[English](../en/03-camera.md) · **日本語** · [简体中文](../zh/03-camera.md)
 
 # RGB・魚眼カメラ
 
@@ -177,4 +177,4 @@ CameraDemo.StartWebCamera と ComputeCamera の対応を確認。
 
 **サンプル**　呼び出し経路　`CameraDemo.StartWebCamera → StopWebCamera / ComputeCamera`　[CameraDemo.cs L221](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/Viewer/Scripts/CameraDemo.cs#L221)
 
-[全項目](../README.ja.md)　·　[中文](../zh/03-camera.md) · [English](../en/03-camera.md)
+[全項目](../README.ja.md)　·　[English](../en/03-camera.md) · **日本語** · [简体中文](../zh/03-camera.md)

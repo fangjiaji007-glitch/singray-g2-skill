@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/06-tags.md) · [English](../en/06-tags.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/06-tags.md) · [日本語](../ja/06-tags.md) · **简体中文**
 
 # 标签与二维码
 
@@ -88,4 +88,4 @@
 
 **示例**　调用线索　`AprilTagPlacementDemo.SetTagCentimeters → SetTargetId → ActualSize → StartRecognition → StopRecognition`　[AprilTagPlacementDemo.cs L108](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/AprilTagPlacement/Scripts/AprilTagPlacementDemo.cs#L108)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/06-tags.md) · [English](../en/06-tags.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/06-tags.md) · [日本語](../ja/06-tags.md) · **简体中文**

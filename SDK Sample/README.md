@@ -1,4 +1,4 @@
-[简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **English**
+**English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
 # SDK Sample · Test one G2 feature at a time
 

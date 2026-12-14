@@ -1,4 +1,4 @@
-[全項目](../README.ja.md)　·　[中文](../zh/09-system.md) · [English](../en/09-system.md)
+[全項目](../README.ja.md)　·　[English](../en/09-system.md) · **日本語** · [简体中文](../zh/09-system.md)
 
 # システム・接続・ビルド
 
@@ -169,4 +169,4 @@ G2 First Run で 59.2「新規コピーで花火をビルド」だけを確認�
 
 **ツール**　呼び出し経路　`G2 First Run → qualify fireworks → BuildPipeline.BuildPlayer`　[first_run.py L236](../../skills/g2-first-run-ja/scripts/first_run.py#L236)
 
-[全項目](../README.ja.md)　·　[中文](../zh/09-system.md) · [English](../en/09-system.md)
+[全項目](../README.ja.md)　·　[English](../en/09-system.md) · **日本語** · [简体中文](../zh/09-system.md)

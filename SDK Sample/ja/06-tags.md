@@ -1,4 +1,4 @@
-[全項目](../README.ja.md)　·　[中文](../zh/06-tags.md) · [English](../en/06-tags.md)
+[全項目](../README.ja.md)　·　[English](../en/06-tags.md) · **日本語** · [简体中文](../zh/06-tags.md)
 
 # タグと QR コード
 
@@ -87,4 +87,4 @@ SelectTagSize は推測しない。
 
 **サンプル**　呼び出し経路　`AprilTagPlacementDemo.SetTagCentimeters → SetTargetId → ActualSize → StartRecognition → StopRecognition`　[AprilTagPlacementDemo.cs L108](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/AprilTagPlacement/Scripts/AprilTagPlacementDemo.cs#L108)
 
-[全項目](../README.ja.md)　·　[中文](../zh/06-tags.md) · [English](../en/06-tags.md)
+[全項目](../README.ja.md)　·　[English](../en/06-tags.md) · **日本語** · [简体中文](../zh/06-tags.md)

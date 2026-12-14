@@ -1,4 +1,4 @@
-[简体中文](Verification.zh-CN.md) · **日本語** · [English](Verification.md)
+[English](Verification.md) · **日本語** · [简体中文](Verification.zh-CN.md)
 
 [一覧へ](README.ja.md)
 

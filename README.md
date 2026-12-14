@@ -1,65 +1,150 @@
-**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+<p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a></p>
 
-# SiNGRAY G2 First Run
+<p align="center">
+  <a href="https://www.hms-global.com/en/service/singray-ar"><img src="docs/assets/singray-g2.png" alt="SiNGRAY G2 AR glasses by HMS, for Unity and Android" width="100%"></a>
+</p>
 
-Use your coding agent to set up a G2, try a sample, or turn a short description into a new fireworks APK. You can build the first app before the headset arrives. No HMS developer account is required.
+<p align="center"><a href="https://www.hms-global.com/en">HMS website</a> &nbsp;·&nbsp; <a href="https://www.hms-global.com/en/service/singray-ar">G2 glasses</a> &nbsp;·&nbsp; <a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">SDK</a> &nbsp;·&nbsp; <a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases">Releases</a></p>
 
-## Start here
+# G2 First Run
 
-Choose a goal. Install the skill for a first session or jump to a prompt in an existing setup.
+Use Codex or Claude Code to set up your SiNGRAY G2, check a sensor or build a Unity app from a plain-language request. You can build your first Android APK before the glasses arrive.
 
-| Section | Goal |
-|---|---|
-| [G2 Skill](skills/g2-first-run-en/SKILL.md) | Install, pair, pin Unity and build an APK from source |
-| [SDK Sample](SDK%20Sample/README.md) | Check one capability at a time. Try head motion, RGB or planes |
-| [Samples](Samples/README.md) | Recreate or adapt small apps and use the sharing template |
+<table>
+  <thead>
+    <tr>
+      <th width="185">Guide</th>
+      <th width="460">Task</th>
+      <th width="215">First step</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="skills/g2-first-run-en/SKILL.md"><strong>G2 Skill</strong></a></td>
+      <td>Set up your PC and pair your G2</td>
+      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-en-Full.zip"><strong>Download ZIP</strong></a></td>
+    </tr>
+    <tr>
+      <td><a href="SDK%20Sample/README.md"><strong>SDK Sample</strong></a></td>
+      <td>Choose from 100 SDK checks</td>
+      <td><a href="SDK%20Sample/en/02-motion.md#test-18-1">Test the IMU</a></td>
+    </tr>
+    <tr>
+      <td><a href="Samples/README.md"><strong>Samples</strong></a></td>
+      <td>Customize a Unity app</td>
+      <td><a href="Samples/Fireworks/README.md">Fireworks</a></td>
+    </tr>
+  </tbody>
+</table>
 
-[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40) · [API reference](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Docs/API-Reference.md) · [Checks and limitations](SDK%20Sample/Verification.md)
+## Quick start
 
-HMS-Unity maintains the SDK separately. When installing only a skill or downloading the v0.4.0 ZIP, open the prompt directories here separately.
+Use **Windows x64** with **Python 3.8+**. The [Full ZIP v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-en-Full.zip) (255 MiB) includes the skill, sample source and a reference APK. For a source build you also need Git, Git LFS and a licensed Unity Editor.
 
-## Install one language
+1. Compare the ZIP digest with [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/SHA256SUMS.txt), then extract the entire archive.
+2. Double-click `Install-Codex.cmd` or `Install-Claude-Code.cmd`. This installs the skill for the current user.
+3. Start a new local session. Select `$g2-first-run-en` in Codex or `/g2-first-run-en` in Claude Code and paste the request below.
 
-### Full ZIP · recommended for a first build
+```text
+Check this PC and build the default fireworks from source.
+Run all seven checks. If they pass, create a second APK.
+Set the title to G2 SKY and use two colors for the fireworks,
+sky blue #35C8FF and violet #AB68FF.
+Play for 9 seconds including the fade.
+Keep both APKs and tell me where to find the build records.
+Do not connect the glasses yet.
+```
 
-1. Get the [English Full ZIP, about 255 MiB](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-en-Full.zip) and [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/SHA256SUMS.txt). Access to a private release requires repository access. You can also obtain the ZIP and a trusted checksum directly from your provider and skip the GitHub account.
-2. In Windows PowerShell run `Get-FileHash .\G2-First-Run-0.4.0-en-Full.zip` and compare the result to the matching line. Extract the entire ZIP. The installers require Python 3.8 or later.
-3. Double-click **Install-Codex.cmd** or **Install-Claude-Code.cmd**. This copies one skill to your personal skills directory. If you have a different edition with the same name, back it up outside the skills directory first.
-4. Open a new local session. In Codex use `$g2-first-run-en`. In Claude Code use `/g2-first-run-en`. If the agent does not detect it, point it to the extracted `SKILL.md` and ask it to follow the guide.
+**Expected result**　The agent returns paths to `G2StarterFireworks.apk` and `G2CustomFireworks.apk`. Check the title, colors and timing on the glasses separately.
 
-For a project-only installation, run `py -3 -B scripts/install.py --agent codex --project "D:\G2Demo"` from the extracted skill directory. Choose an existing project folder. Substitute `claude-code` for Claude Code.
+<details>
+<summary>Verify the ZIP, upgrade or install for a single project</summary>
 
-### Lightweight GitHub installation
+From the download folder, run the following command in PowerShell. Match its SHA-256 to the line for your language.
 
-If you already have Node.js, Git and read access to the repository, choose one command in a fresh project directory. The third-party [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) copies the chosen skill from the default branch. Back up any existing skill of the same name before using `-y`.
+```powershell
+Get-FileHash .\G2-First-Run-0.4.0-en-Full.zip -Algorithm SHA256
+```
 
-**[Codex](https://developers.openai.com/codex/skills/)**
+Private release links require repository access. You can also obtain the archive and a trusted checksum directly from your provider. No HMS developer account is required. The installer copies one language edition and leaves existing installations with different content untouched. Back up the old copy outside the skill directory before upgrading.
+
+For a project-only install, replace `D:\G2Demo` with your existing project folder. Run one command from the extracted skill directory.
+
+```powershell
+py -3 -B scripts/install.py --agent codex --project "D:\G2Demo"
+```
+
+```powershell
+py -3 -B scripts/install.py --agent claude-code --project "D:\G2Demo"
+```
+
+Other local agents can follow the extracted [SKILL.md](skills/g2-first-run-en/SKILL.md).
+
+</details>
+
+<details>
+<summary>Install the lightweight skill with one command</summary>
+
+With Node.js and Git read access, run one command from your project. The [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) copies the default branch. Back up any same-name skill before using `-y`.
+
+[Codex](https://developers.openai.com/codex/skills/)
+
 ```powershell
 npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-first-run-en --agent codex --copy -y
 ```
-**[Claude Code](https://code.claude.com/docs/en/skills)**
+
+[Claude Code](https://code.claude.com/docs/en/skills)
+
 ```powershell
 npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-first-run-en --agent claude-code --copy -y
 ```
 
-Both editions include the source, toolchain pins and reference criteria. Only the Full release asset contains a prebuilt reference APK. GitHub's automatic source archive contains the lightweight editions. First-time setup may download tools and the [pinned public SDK](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40).
+The lightweight install and GitHub’s automatic source ZIP include the sample source and reference checks. Only the Full release ZIP includes the prebuilt APK.
 
-## Ask for your first app
+</details>
 
-> I have never used G2 or Unity. Check this computer, build the default fireworks from source and verify the result. Then change the title to G2 SKY, use only sky blue #35C8FF and violet #AB68FF, and finish after 9 seconds including the fade. Keep both APKs and show me the paths, checks and any remaining limitations. Skip the headset for now.
+## Build compatibility
 
-- Building requires a local agent that can run commands on Windows x64, Git, Git LFS, Python 3.8+ and a licensed Unity 2022.3.62f3 with Android Build Support, SDK, NDK and OpenJDK. Use a short writable path with plenty of disk space. Handle sign-in, licenses and system approvals yourself.
-- Look for `environment_verified` with seven checks in `environment.json`. Checking a prebuilt APK alone only establishes file integrity. The customized build should have `custom_apk_verified` in `custom.json` beside the new `G2CustomFireworks.apk`. Use 1–32 printable ASCII characters for the title and 5–300 seconds including the final 1.6-second fade.
-- The file digest and debug certificate can differ across builds. The scene title and timing/color markers can be checked in the APK. Confirm visuals, elapsed time, tracking and performance separately on the G2.
-- The test apps are debug signed. The SDK declares permissions including camera, microphone and location. All variants share `com.singray.starter.fireworks`. Confirm the device, permissions and existing data before installation. If signatures differ, avoid overwriting or automatically removing an installed app.
+| Component | Tested configuration |
+| --- | --- |
+| Development PC | Windows x64 · Python 3.8+ · Git · Git LFS |
+| Unity Editor | **2022.3.62f3** · Android Build Support · SDK · NDK · OpenJDK |
+| G2 Native SDK | [4.2.0.2 · `11cbcce`](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40) · [API reference](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Docs/API-Reference.md) |
+| Build target | Android ARM64 · IL2CPP · min API 30 · target API 35 |
 
-## Explore further
+First-time setup needs internet access to download dependencies. Complete Unity sign-in, licensing and system prompts yourself. Allow room on both the project and system drives.
 
-[Unboxing and pairing](skills/g2-first-run-en/references/device.md) · [Unity builds](skills/g2-first-run-en/references/build.md) · [Sample index](skills/g2-first-run-en/references/examples.md) · [82 test cards](skills/g2-first-run-en/references/probes.md) · [Measurements](skills/g2-first-run-en/references/measure.md) · [Maintainer guide](CONTRIBUTING.md)
+<details>
+<summary>Read the build results</summary>
 
-Try “Guide me through opening the first demo, one step at a time” or “Measure head movement for 10 seconds and explain each column.”
+- `environment_verified` in `environment.json` confirms a local build and seven checks. Checking the reference APK alone verifies file integrity.
+- `custom_apk_verified` in `custom.json` confirms the scene title and configuration markers. Titles accept 1–32 printable ASCII characters. Durations are 5–300 seconds including a 1.6-second fade.
+- Missing-script warnings were observed for `HandMenu_Small` and `rgbrecord`. Check the affected scenes on hardware. The digest and debug certificate may vary between builds.
 
-## Two Windows checks
+</details>
 
-- A large APK can briefly be held open by another program. The installer retries moving the verified directory for up to 15 seconds. If Windows still reports a locked file or error 267, close any open archive previews, extract to a fresh short local path and retry. Keep your existing skill until installation succeeds.
-- Unity's Android extension may scan ADB devices and stop the ADB server when the Editor closes, even in build-only mode. Use a separate workstation if another debugging session must remain uninterrupted. A build alone never confirms headset behavior.
+## Try a feature on G2
+
+Once the glasses are ready, open the [pairing guide](skills/g2-first-run-en/references/device.md) or ask your agent to guide you through a single check.
+
+[Physical keys](SDK%20Sample/en/02-motion.md#test-38-1) · [RGB preview](SDK%20Sample/en/03-camera.md#test-x18) · [Tabletop detection](SDK%20Sample/en/05-space.md#test-x10) · [AprilTag placement](SDK%20Sample/en/06-tags.md#test-30-1)
+
+The SDK Sample catalog contains [82 bundled checks](skills/g2-first-run-en/references/probes.md) and 18 additions. Open [SDK Sample](SDK%20Sample/README.md) separately when using the v0.4.0 ZIP. The [verification record](SDK%20Sample/Verification.md) covers offline prompt and source checks. Device performance needs separate testing.
+
+> **Before installing an APK**
+> The SDK declares camera, microphone and location permissions. Debug builds share `com.singray.starter.fireworks`. Confirm the target, signing certificate, permissions and existing data before deployment. Never uninstall automatically.
+
+<details>
+<summary>Troubleshooting and issue reports</summary>
+
+- If Windows reports a locked file or error 267, close archive previews and extract to a new short path. The installer retries temporary locks for up to 15 seconds.
+- Unity’s Android extension may scan devices and stop the ADB server on exit. If another debugging session must stay active, use a separate workstation.
+- To report an issue, include the skill, Unity and SDK versions, steps, expected result and a redacted error. Omit serial numbers, credentials, pairing codes and customer recordings.
+
+</details>
+
+---
+
+[Build guide](skills/g2-first-run-en/references/build.md) · [Sample index](skills/g2-first-run-en/references/examples.md) · [Measurements](skills/g2-first-run-en/references/measure.md) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/fangjiaji007-glitch/singray-g2-skill/issues)
+
+<sub>Product image from the <a href="https://prtimes.jp/main/html/rd/p/000000015.000110128.html">HMS SiNGRAY G2 announcement</a>.</sub>

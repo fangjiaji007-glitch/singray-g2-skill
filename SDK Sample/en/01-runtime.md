@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/01-runtime.md) · [日本語](../ja/01-runtime.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/01-runtime.md) · [简体中文](../zh/01-runtime.md)
 
 # Startup, modes and stereo tracking
 
@@ -206,4 +206,4 @@ Without hardware verify the call path and mark device testing pending.
 
 **Low-level**　Low-level reference, verify the contract first　`API.xslam_get_pose_confidence`　[API.cs L358](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Sdk/Xslam/Scripts/API.cs#L358)
 
-[All checks](../README.md)　·　[中文](../zh/01-runtime.md) · [日本語](../ja/01-runtime.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/01-runtime.md) · [简体中文](../zh/01-runtime.md)

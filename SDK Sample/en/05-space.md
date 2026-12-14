@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/05-space.md) · [日本語](../ja/05-space.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/05-space.md) · [简体中文](../zh/05-space.md)
 
 # Planes, meshes and maps
 
@@ -116,4 +116,4 @@ Without approval give a plan only.
 
 **Sample**　Call path　`onMapLoadCompleteEvent / onMapMatchingEvent → LoadSlamMap`　[XvSpatialMapManager.cs L216](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs#L216)
 
-[All checks](../README.md)　·　[中文](../zh/05-space.md) · [日本語](../ja/05-space.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/05-space.md) · [简体中文](../zh/05-space.md)

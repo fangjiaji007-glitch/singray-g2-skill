@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/04-depth.md) · [English](../en/04-depth.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/04-depth.md) · [日本語](../ja/04-depth.md) · **简体中文**
 
 # 深度、点云、RGBD 与标定
 
@@ -203,4 +203,4 @@
 
 **缺入口**　此版缺少的完整入口　`RgbdCapturePanel · RGB ↔ depth Δt`　[相邻实现，不能替代 · API.cs L355](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Sdk/Xslam/Scripts/API.cs#L355)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/04-depth.md) · [English](../en/04-depth.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/04-depth.md) · [日本語](../ja/04-depth.md) · **简体中文**

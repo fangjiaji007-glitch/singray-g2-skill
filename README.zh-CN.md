@@ -1,66 +1,147 @@
-[English](README.md) · **简体中文** · [日本語](README.ja.md)
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <strong>简体中文</strong></p>
 
-# SiNGRAY G2 上手助手
+<p align="center">
+  <a href="https://www.hms-global.com/service/singray-ar"><img src="docs/assets/singray-g2.png" alt="HMS SiNGRAY G2 工业 AR 眼镜，支持 Unity 与 Android 开发" width="100%"></a>
+</p>
 
-第一次接触 G2，可以直接让本机的编程助手带你开箱、连接眼镜、编译烟花，或用一句话改出自己的 APK。无需注册 HMS 开发平台。只做编译时，手边可以没有眼镜。
+<p align="center"><a href="https://www.hms-global.com/">HMS 官网</a> &nbsp;·&nbsp; <a href="https://www.hms-global.com/service/singray-ar">G2 产品页</a> &nbsp;·&nbsp; <a href="https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK">Native SDK</a> &nbsp;·&nbsp; <a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases">版本发布</a></p>
 
-## 从这里开始
+# G2 First Run 开发指南
 
-先选你想做的事。第一次用眼镜先装 Skill，已有开发环境可以直接复制单项提示词。
+用中文告诉 Codex 或 Claude Code 你想做什么。它可以带你连接 SiNGRAY G2、检查传感器，或用 Unity 编译应用。眼镜还没到手，也能先在电脑上生成第一个 Android APK。
 
-| 入口 | 选择目标 |
-|---|---|
-| [G2 Skill](skills/g2-first-run-zh/SKILL.md) | 安装、连接、锁定 Unity 环境、从源码构建 APK |
-| [SDK Sample](SDK%20Sample/README.zh-CN.md) | 每次测一个接口或场景。先试转头、彩色相机或桌面检测 |
-| [Samples](Samples/README.zh-CN.md) | 复现并改造完整的小应用，查看团队分享格式 |
+<table>
+  <thead>
+    <tr>
+      <th width="185">入口</th>
+      <th width="432">可以做什么</th>
+      <th width="243">第一步</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="skills/g2-first-run-zh/SKILL.md"><strong>G2 Skill</strong></a></td>
+      <td>配置 Windows 开发环境，连接眼镜</td>
+      <td><a href="https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-zh-Full.zip"><strong>下载 ZIP</strong></a></td>
+    </tr>
+    <tr>
+      <td><a href="SDK%20Sample/README.zh-CN.md"><strong>SDK Sample</strong></a></td>
+      <td>用 100 条提示词逐项验证 SDK 功能</td>
+      <td><a href="SDK%20Sample/zh/02-motion.md#test-18-1">测 IMU</a></td>
+    </tr>
+    <tr>
+      <td><a href="Samples/README.zh-CN.md"><strong>Samples</strong></a></td>
+      <td>调整应用的文字、配色和播放时长</td>
+      <td><a href="Samples/Fireworks/README.zh-CN.md">双色烟花</a></td>
+    </tr>
+  </tbody>
+</table>
 
-[Native SDK 4.2.0.2](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40) · [接口说明](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Docs/API-Reference.md) · [核验范围与已知限制](SDK%20Sample/Verification.zh-CN.md)
+## 快速开始
 
-本仓库保存 Skill 与提示词，SDK 上游由 HMS-Unity 单独维护。只装 Skill 或只下载 v0.4.0 ZIP 时，请另开上面的提示词目录。
+在 **Windows x64** 上准备好 **Python 3.8 或更高版本**。[中文完整版 v0.4.0](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-zh-Full.zip) 约 255 MiB，含 Skill、样例源码和参考 APK。编译源码还需要 Git、Git LFS 和已激活的 Unity。
 
-## 选一种安装方式
+1. 对照 [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/SHA256SUMS.txt) 核对 ZIP 的校验值，然后完整解压。
+2. 按使用的助手双击 `Install-Codex.cmd` 或 `Install-Claude-Code.cmd`，安装到当前用户的技能目录。
+3. 在本机打开新会话。Codex 选 `$g2-first-run-zh`，Claude Code 选 `/g2-first-run-zh`，再粘贴下面的请求。
 
-### 完整版 · 推荐第一次使用
+```text
+先别连接眼镜。请检查电脑，从源码编译默认烟花，完成七项验证。
+通过后，把文字改成 HELLO G2，烟花只用冰蓝 #61DEFF 和金色 #FFBA32，
+连淡出一共播放 8 秒。另存一个新的 APK。
+保留两个 APK，告诉我文件和验证记录在哪里。
+```
 
-1. 下载 [中文 Full ZIP，约 255 MiB](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/G2-First-Run-0.4.0-zh-Full.zip) 和 [SHA256SUMS.txt](https://github.com/fangjiaji007-glitch/singray-g2-skill/releases/download/v0.4.0/SHA256SUMS.txt)。私有仓库需要访问权限。也可以向交付人员索取对应语言的 ZIP 和可信校验值，无需 GitHub 账号。
-2. 在 Windows PowerShell 运行 `Get-FileHash .\G2-First-Run-0.4.0-zh-Full.zip`，确认与清单一致后完整解压。不要直接在压缩包里启动。安装器需要 Python 3.8 或更高版本。
-3. 使用 Codex 就双击 `Install-Codex.cmd`，使用 Claude Code 就双击 `Install-Claude-Code.cmd`。安装器只复制这一种语言到当前用户的技能目录，遇到不同版本会保留原目录。升级前把旧版备份到技能目录外。
-4. 打开新的本地会话。Codex 用 `$g2-first-run-zh`，Claude Code 用 `/g2-first-run-zh`。如果没有自动识别，把解压后的 `SKILL.md` 路径交给助手，请它按该文件执行。
+**完成标志**　助手返回 `G2StarterFireworks.apk` 和 `G2CustomFireworks.apk` 的保存位置。眼镜里的文字、颜色和实际播放时长还需单独确认。
 
-只给某个项目安装时，在解压后的 `g2-first-run-zh` 目录运行 `py -3 -B scripts/install.py --agent codex --project "D:\G2Demo"`。项目目录应已存在。也可将 `codex` 换成 `claude-code`。
+<details>
+<summary>校验 ZIP、升级或仅安装到指定项目</summary>
 
-### GitHub 轻量版 · 已安装 Node.js 和 Git 的团队
+在下载目录打开 PowerShell，执行以下命令，核对清单中同名文件的 SHA-256。
 
-先确认 Git 可读取本仓库。在目标项目新目录中选择一条命令。第三方 [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) 从默认分支复制技能。使用 `-y` 前请备份同名技能。
+```powershell
+Get-FileHash .\G2-First-Run-0.4.0-zh-Full.zip -Algorithm SHA256
+```
 
-**[Codex](https://developers.openai.com/codex/skills/)**
+私有发布页需要仓库权限。没有权限时，可以直接向交付人员索取 ZIP 和可信校验值，无需注册 HMS 开发者账号。安装器只复制所选语言，发现内容不同的同名目录会保留原文件。升级前先把旧版备份到技能目录外。
+
+只给某个项目安装时，先把路径换成已存在的项目目录，在解压后的 Skill 目录中选一条执行。
+
+```powershell
+py -3 -B scripts/install.py --agent codex --project "D:\G2Demo"
+```
+
+```powershell
+py -3 -B scripts/install.py --agent claude-code --project "D:\G2Demo"
+```
+
+其他本地编程助手可以直接读取解压后的 [SKILL.md](skills/g2-first-run-zh/SKILL.md)。
+
+</details>
+
+<details>
+<summary>用一条命令安装轻量版</summary>
+
+已安装 Node.js 且 Git 能读取本仓库时，在目标项目中选一条执行。[Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) 会从默认分支复制 Skill。使用 `-y` 前先备份同名技能。
+
+[Codex](https://developers.openai.com/codex/skills/)
+
 ```powershell
 npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-first-run-zh --agent codex --copy -y
 ```
-**[Claude Code](https://code.claude.com/docs/en/skills)**
+
+[Claude Code](https://code.claude.com/docs/en/skills)
+
 ```powershell
 npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-first-run-zh --agent claude-code --copy -y
 ```
 
-轻量版包含源码、脚本、版本锁和验收标准。只有 Full ZIP 包含预编译的参考 APK。GitHub 自动生成的 Source code ZIP 也只有轻量版。两者首次配置都可能需要联网下载工具和[公开 SDK](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40)。
+轻量安装和 GitHub 自动生成的源码 ZIP 都有样例源码和验证标准。只有发布页的完整版 ZIP 附带预编译参考 APK。
 
-## 把这段话交给助手
+</details>
 
-> 我第一次用 G2，不会 Unity。请检查这台电脑，从源码编译默认烟花并对照参考标准。通过后把文字改成 HELLO G2，烟花只用冰蓝 #61DEFF 和金色 #FFBA32，连淡出一共 8 秒。另存新 APK，把两个文件的路径、验收结果和没测的部分告诉我。先不连接眼镜。
+## 构建环境与版本
 
-- 本地构建支持 Windows x64。需要能执行本机命令的助手、Git、Git LFS、Python 3.8+ 和已授权的 Unity 2022.3.62f3，含 Android Build Support、SDK、NDK 和 OpenJDK。建议使用短路径和充足的可用空间。首次登录、授权和系统确认由本人完成。
-- 验收默认烟花时，查看 `environment.json` 中的 `environment_verified` 和七项检查。单纯校验参考 APK 只证明文件完整。改版成功后，新的 `G2CustomFireworks.apk` 旁应有 `custom.json`，状态为 `custom_apk_verified`。改版标题支持 1–32 个可打印 ASCII 字符，时长 5–300 秒，含最后 1.6 秒淡出。
-- 不同构建的哈希和调试证书可能不同。包内场景标题、配色和时长标记可以静态核对。显示效果、实际时长、传感器和性能需要在眼镜上另测。
-- 测试 APK 使用调试签名，SDK 会声明相机、麦克风、位置等权限。参考包与本地包共用 `com.singray.starter.fireworks`。安装前确认目标设备、权限和已有数据，签名不同时请勿直接覆盖或自动卸载。
+| 组件 | 验证使用的配置 |
+| --- | --- |
+| 开发电脑 | Windows x64 · Python 3.8+ · Git · Git LFS |
+| Unity Editor | **2022.3.62f3** · Android Build Support · SDK · NDK · OpenJDK |
+| G2 Native SDK | [4.2.0.2 · `11cbcce`](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/tree/11cbcce4405872be2e48a6ee26ab88ba3765ba40) · [API 参考](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Docs/API-Reference.md) |
+| 构建目标 | Android ARM64 · IL2CPP · min API 30 · target API 35 |
 
-## 继续探索
+首次配置需联网下载依赖。Unity 登录、许可和系统确认由本人完成。请确保工作盘和系统盘都有足够的可用空间。
 
-- [开箱和连接](skills/g2-first-run-zh/references/device.md) · [Unity 构建](skills/g2-first-run-zh/references/build.md) · [样例导航](skills/g2-first-run-zh/references/examples.md)
-- [82 张能力测试卡](skills/g2-first-run-zh/references/probes.md) · [实测记录方法](skills/g2-first-run-zh/references/measure.md) · [开发维护](CONTRIBUTING.md)
+<details>
+<summary>查看构建与验包结果</summary>
 
-可以继续说“我刚戴上眼镜，一步一步教我打开已有的 Demo”，或者“帮我测 10 秒头部转动，说明每一列数据的含义”。
+- `environment.json` 中的 `environment_verified` 说明本地构建和七项检查通过。单独核对参考 APK 只能证明文件完整。
+- `custom.json` 中的 `custom_apk_verified` 说明已核对场景标题与配置标记。标题支持 1–32 个可打印 ASCII 字符，播放时间 5–300 秒，包含最后 1.6 秒的淡出。
+- 构建中出现过 `HandMenu_Small` 和 `rgbrecord` 脚本缺失警告，相关场景需上机确认。不同构建的文件摘要和调试证书可能不同。
 
-## 两个容易忽略的 Windows 细节
+</details>
 
-- 大 APK 可能被其他进程短暂占用。安装器在移动已校验目录时最多重试 15 秒。如仍提示文件被占用或错误 267，先关闭压缩包预览，重新解压到新的本地短路径再试。请保留原有技能。
-- 即使只做编译，Unity 的 Android 扩展也可能扫描 ADB 设备并在退出时停止 ADB 服务。若电脑上有不可中断的设备调试任务，请使用独立工位构建。编译结果不代表眼镜上的运行效果。
+## 在 G2 上试一个功能
+
+拿到眼镜后，可以看[连接指南](skills/g2-first-run-zh/references/device.md)，或让助手带你一次试一个功能。
+
+[实体按键](SDK%20Sample/zh/02-motion.md#test-38-1) · [彩色相机](SDK%20Sample/zh/03-camera.md#test-x18) · [桌面平面检测](SDK%20Sample/zh/05-space.md#test-x10) · [标签定位](SDK%20Sample/zh/06-tags.md#test-30-1)
+
+完整目录包含 [Skill 内置的 82 项检查](skills/g2-first-run-zh/references/probes.md)及 18 项扩展测试。使用 v0.4.0 ZIP 时，请单独打开 [SDK Sample](SDK%20Sample/README.zh-CN.md) 获取完整目录。[验证记录](SDK%20Sample/Verification.zh-CN.md)涵盖提示词和源码核对，设备性能需另做实测。
+
+> **安装前检查**
+> SDK 声明相机、麦克风、位置等权限。调试包共用 `com.singray.starter.fireworks`。部署前确认设备、签名、权限及原有数据，不要自动卸载已有应用。
+
+<details>
+<summary>常见问题和反馈方式</summary>
+
+- Windows 提示文件被占用或错误 267 时，请关闭压缩包预览，换一个较短的本地路径解压。安装器遇到临时文件锁会重试最多 15 秒。
+- Unity 的 Android 扩展可能自动扫描设备，并在退出时停止 ADB 服务。其他调试任务不能中断时，请使用独立工位。
+- 反馈问题时请附 Skill、Unity 和 SDK 版本、复现步骤、预期结果及脱敏错误。请勿上传序列号、账号凭据、配对码或客户影像。
+
+</details>
+
+---
+
+[构建指南](skills/g2-first-run-zh/references/build.md) · [示例索引](skills/g2-first-run-zh/references/examples.md) · [实测方法](skills/g2-first-run-zh/references/measure.md) · [参与维护](CONTRIBUTING.md) · [问题反馈](https://github.com/fangjiaji007-glitch/singray-g2-skill/issues)
+
+<sub>产品图片来源 <a href="https://prtimes.jp/main/html/rd/p/000000015.000110128.html">HMS 的 SiNGRAY G2 发布资料</a>。</sub>

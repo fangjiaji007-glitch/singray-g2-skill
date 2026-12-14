@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/05-space.md) · [English](../en/05-space.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/05-space.md) · [日本語](../ja/05-space.md) · **简体中文**
 
 # 平面、网格与空间地图
 
@@ -97,4 +97,4 @@ SpatialMesh 先订阅再开始，按 mapID 统计顶点、法线和三角索引�
 
 **示例**　调用线索　`onMapLoadCompleteEvent / onMapMatchingEvent → LoadSlamMap`　[XvSpatialMapManager.cs L216](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Foundation/SpatialMap/Scripts/XvSpatialMapManager.cs#L216)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/05-space.md) · [English](../en/05-space.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/05-space.md) · [日本語](../ja/05-space.md) · **简体中文**

@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/02-motion.md) · [日本語](../ja/02-motion.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/02-motion.md) · [简体中文](../zh/02-motion.md)
 
 # IMU, ambient light and keys
 
@@ -150,4 +150,4 @@ Leave hardware untested.
 
 **Tooling**　Call path　`SingrayKeyInput.SimulateKnob → KnobRotated`　[SingrayKeyInput.cs L200](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Input/Runtime/SingrayKeyInput.cs#L200)
 
-[All checks](../README.md)　·　[中文](../zh/02-motion.md) · [日本語](../ja/02-motion.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/02-motion.md) · [简体中文](../zh/02-motion.md)

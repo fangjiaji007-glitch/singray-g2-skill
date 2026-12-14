@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/08-media.md) · [日本語](../ja/08-media.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/08-media.md) · [简体中文](../zh/08-media.md)
 
 # Capture, streaming and audio
 
@@ -179,4 +179,4 @@ No device writes.
 
 **Conditional**　Check availability first　`StartAVW / StartASR → StopAVW / StopASR`　[XvSpeechVoiceDemo.cs L83](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/SpeechVoice/Scripts/XvSpeechVoiceDemo.cs#L83)
 
-[All checks](../README.md)　·　[中文](../zh/08-media.md) · [日本語](../ja/08-media.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/08-media.md) · [简体中文](../zh/08-media.md)

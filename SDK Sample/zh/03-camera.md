@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/03-camera.md) · [English](../en/03-camera.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/03-camera.md) · [日本語](../ja/03-camera.md) · **简体中文**
 
 # 彩色相机与鱼眼
 
@@ -175,4 +175,4 @@ SDK 注释指定 YUV 为 I420，先核对尺寸、容量与步幅，各自保留
 
 **示例**　调用线索　`CameraDemo.StartWebCamera → StopWebCamera / ComputeCamera`　[CameraDemo.cs L221](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/Viewer/Scripts/CameraDemo.cs#L221)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/03-camera.md) · [English](../en/03-camera.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/03-camera.md) · [日本語](../ja/03-camera.md) · **简体中文**

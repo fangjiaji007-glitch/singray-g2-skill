@@ -1,4 +1,4 @@
-[全項目](../README.ja.md)　·　[中文](../zh/01-runtime.md) · [English](../en/01-runtime.md)
+[全項目](../README.ja.md)　·　[English](../en/01-runtime.md) · **日本語** · [简体中文](../zh/01-runtime.md)
 
 # 起動・モード・両眼追跡
 
@@ -174,4 +174,4 @@ G2 First Run で 05.3「トラッキングが途切れて復帰する様子を�
 
 **低水準**　低水準の参照先。仕様を先に確認　`API.xslam_get_pose_confidence`　[API.cs L358](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Sdk/Xslam/Scripts/API.cs#L358)
 
-[全項目](../README.ja.md)　·　[中文](../zh/01-runtime.md) · [English](../en/01-runtime.md)
+[全項目](../README.ja.md)　·　[English](../en/01-runtime.md) · **日本語** · [简体中文](../zh/01-runtime.md)

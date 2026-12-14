@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/06-tags.md) · [日本語](../ja/06-tags.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/06-tags.md) · [简体中文](../zh/06-tags.md)
 
 # Tags and QR codes
 
@@ -100,4 +100,4 @@ Without hardware verify the call path and mark device testing pending.
 
 **Sample**　Call path　`AprilTagPlacementDemo.SetTagCentimeters → SetTargetId → ActualSize → StartRecognition → StopRecognition`　[AprilTagPlacementDemo.cs L108](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/AprilTagPlacement/Scripts/AprilTagPlacementDemo.cs#L108)
 
-[All checks](../README.md)　·　[中文](../zh/06-tags.md) · [日本語](../ja/06-tags.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/06-tags.md) · [简体中文](../zh/06-tags.md)

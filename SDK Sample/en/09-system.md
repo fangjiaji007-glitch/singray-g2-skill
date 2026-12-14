@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/09-system.md) · [日本語](../ja/09-system.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/09-system.md) · [简体中文](../zh/09-system.md)
 
 # System, connectivity and builds
 
@@ -195,4 +195,4 @@ Separate build and device results.
 
 **Tooling**　Call path　`G2 First Run → qualify fireworks → BuildPipeline.BuildPlayer`　[first_run.py L236](../../skills/g2-first-run-en/scripts/first_run.py#L236)
 
-[All checks](../README.md)　·　[中文](../zh/09-system.md) · [日本語](../ja/09-system.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/09-system.md) · [简体中文](../zh/09-system.md)

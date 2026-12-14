@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/02-motion.md) · [English](../en/02-motion.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/02-motion.md) · [日本語](../ja/02-motion.md) · **简体中文**
 
 # IMU、环境光和按键
 
@@ -127,4 +127,4 @@
 
 **工具链**　调用线索　`SingrayKeyInput.SimulateKnob → KnobRotated`　[SingrayKeyInput.cs L200](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Input/Runtime/SingrayKeyInput.cs#L200)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/02-motion.md) · [English](../en/02-motion.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/02-motion.md) · [日本語](../ja/02-motion.md) · **简体中文**

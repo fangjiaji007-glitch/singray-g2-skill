@@ -1,4 +1,4 @@
-[All checks](../README.md)　·　[中文](../zh/03-camera.md) · [日本語](../ja/03-camera.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/03-camera.md) · [简体中文](../zh/03-camera.md)
 
 # RGB and tracking cameras
 
@@ -206,4 +206,4 @@ Without hardware verify the call path and mark device testing pending.
 
 **Sample**　Call path　`CameraDemo.StartWebCamera → StopWebCamera / ComputeCamera`　[CameraDemo.cs L221](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/Viewer/Scripts/CameraDemo.cs#L221)
 
-[All checks](../README.md)　·　[中文](../zh/03-camera.md) · [日本語](../ja/03-camera.md)
+[All checks](../README.md)　·　**English** · [日本語](../ja/03-camera.md) · [简体中文](../zh/03-camera.md)

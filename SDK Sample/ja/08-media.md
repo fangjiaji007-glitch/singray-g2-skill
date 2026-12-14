@@ -1,4 +1,4 @@
-[全項目](../README.ja.md)　·　[中文](../zh/08-media.md) · [English](../en/08-media.md)
+[全項目](../README.ja.md)　·　[English](../en/08-media.md) · **日本語** · [简体中文](../zh/08-media.md)
 
 # 合成・録画・配信・音声
 
@@ -153,4 +153,4 @@ G2 First Run で X14「音声の入口」だけを確認。
 
 **条件付き**　先に対応条件を確認　`StartAVW / StartASR → StopAVW / StopASR`　[XvSpeechVoiceDemo.cs L83](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/SampleScenes/SpeechVoice/Scripts/XvSpeechVoiceDemo.cs#L83)
 
-[全項目](../README.ja.md)　·　[中文](../zh/08-media.md) · [English](../en/08-media.md)
+[全項目](../README.ja.md)　·　[English](../en/08-media.md) · **日本語** · [简体中文](../zh/08-media.md)

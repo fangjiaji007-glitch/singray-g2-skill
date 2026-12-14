@@ -1,4 +1,4 @@
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/07-interaction.md) · [English](../en/07-interaction.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/07-interaction.md) · [日本語](../ja/07-interaction.md) · **简体中文**
 
 # 手势、凝视、键盘与眼动
 
@@ -192,4 +192,4 @@ Hub 键盘使用 MRTK Alpha 布局，用虚构文本核对编辑、删除、确�
 
 **有条件**　先核对条件　`GazeCalibrationEnter / GazeCalibrationCollect / CalibrationComplete`　[XvEyeTrackingManager.cs L415](https://github.com/HMS-Unity/SiNGRAY_G2_NativeSDK/blob/11cbcce4405872be2e48a6ee26ab88ba3765ba40/Assets/XRFoundation/Core/Foundation/EyeTracking/Scripts/XvEyeTrackingManager.cs#L415)
 
-[所有验证项](../README.zh-CN.md)　·　[日本語](../ja/07-interaction.md) · [English](../en/07-interaction.md)
+[所有验证项](../README.zh-CN.md)　·　[English](../en/07-interaction.md) · [日本語](../ja/07-interaction.md) · **简体中文**

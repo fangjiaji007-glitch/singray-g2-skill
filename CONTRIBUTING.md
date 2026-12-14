@@ -1,6 +1,6 @@
-# Maintaining the three editions · 维护三语版本 · 3 言語版の保守
+# Maintaining the three editions · 3 言語版の保守 · 维护三语版本
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
 ## Release check
 
