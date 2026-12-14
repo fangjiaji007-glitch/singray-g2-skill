@@ -171,6 +171,12 @@ npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-firs
 > **APK をインストールする前に**
 > SDK はカメラ、マイク、位置情報などの権限を宣言します。デバッグ版のパッケージ名は共通で `com.singray.starter.fireworks` です。対象、署名、権限、既存データを確認し、既存アプリを自動削除しないでください。
 
+## [📖 はじめての方へ · AI で最初の G2 アプリを作ろう →](START-HERE.ja.md)
+
+各手順には、AI エージェントに送る依頼文と結果の確認方法があります。今の状況に合うところから始められます。
+
+[スキルを導入する](START-HERE.ja.md#s1)　·　[グラスなしで最初の APK を作る](START-HERE.ja.md#s4)　·　[G2 で動作を確認する](START-HERE.ja.md#s6)
+
 <details>
 <summary>トラブル対処と報告方法</summary>
 

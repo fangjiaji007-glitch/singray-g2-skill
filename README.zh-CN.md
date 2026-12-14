@@ -170,6 +170,12 @@ npx --yes skills@1.10.1 add fangjiaji007-glitch/singray-g2-skill --skill g2-firs
 > **安装前检查**
 > SDK 声明相机、麦克风、位置等权限。调试包共用 `com.singray.starter.fireworks`。部署前确认设备、签名、权限及原有数据，不要自动卸载已有应用。
 
+## [📖 从这里开始 · 用 AI 做出你的第一个 G2 应用 →](START-HERE.zh-CN.md)
+
+每一步都有可以直接发给 AI 助手的提示词和检查结果的方法。选一个适合你当前进度的起点。
+
+[安装 Skill](START-HERE.zh-CN.md#s1)　·　[没有眼镜，先编译第一个 APK](START-HERE.zh-CN.md#s4)　·　[戴上 G2 做实机验证](START-HERE.zh-CN.md#s6)
+
 <details>
 <summary>常见问题和反馈方式</summary>
 

@@ -173,6 +173,12 @@ The SDK Sample catalog contains [82 bundled checks](skills/g2-first-run-en/refer
 > **Before installing an APK**
 > The SDK declares camera, microphone and location permissions. Debug builds share `com.singray.starter.fireworks`. Confirm the target, signing certificate, permissions and existing data before deployment. Never uninstall automatically.
 
+## [📖 Start here · Build your first G2 app with AI →](START-HERE.md)
+
+Each step includes a prompt to send your agent and a way to check the result. Pick up where you are.
+
+[Install the skill](START-HERE.md#s1)　·　[Build your first APK without glasses](START-HERE.md#s4)　·　[Test on G2](START-HERE.md#s6)
+
 <details>
 <summary>Troubleshooting and issue reports</summary>
 
